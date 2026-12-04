@@ -123,7 +123,7 @@
       },
       {
         "id": "merge025",
-        "label": "Linear specialists · 25:75",
+        "label": "Linear Expert Fusion (α = 0.25)",
         "ske_accuracy": 0.6141707920792079,
         "world_success": 0.7839643652561247,
         "world_raw_score": 67.3207126948775,
@@ -132,11 +132,12 @@
           "eval/runs/fusion-ratio-dev-20261018-merge025-sciknoweval-validation",
           "eval/runs/fusion-ratio-dev-20261018-merge025-scienceworld-dev"
         ],
-        "samples_sha256": "0b7c1565f9b6839050898583c94392787839f7f746761310ac17262ec7f9e721"
+        "samples_sha256": "0b7c1565f9b6839050898583c94392787839f7f746761310ac17262ec7f9e721",
+        "reasoning_expert_weight": 0.25
       },
       {
         "id": "merge050",
-        "label": "Linear specialists · 50:50",
+        "label": "Linear Expert Fusion",
         "ske_accuracy": 0.6922957920792079,
         "world_success": 0.7422048997772829,
         "world_raw_score": 59.67538975501114,
@@ -145,11 +146,12 @@
           "eval/runs/fusion-ratio-dev-20261018-merge050-sciknoweval-validation",
           "eval/runs/fusion-linear050-20261016-merge050-on-scienceworld-dev"
         ],
-        "samples_sha256": "686c980cbb4a824b9fe8789cf7e5bcdc0371e4b9384990030beb1832eda36d21"
+        "samples_sha256": "686c980cbb4a824b9fe8789cf7e5bcdc0371e4b9384990030beb1832eda36d21",
+        "reasoning_expert_weight": 0.5
       },
       {
         "id": "merge075",
-        "label": "Linear specialists · 75:25",
+        "label": "Linear Expert Fusion (α = 0.75)",
         "ske_accuracy": 0.724319306930693,
         "world_success": 0.4916481069042316,
         "world_raw_score": 23.767260579064587,
@@ -158,11 +160,12 @@
           "eval/runs/fusion-ratio-dev-20261018-merge075-sciknoweval-validation",
           "eval/runs/fusion-ratio-dev-20261018-merge075-scienceworld-dev"
         ],
-        "samples_sha256": "5ea9c348fe0a20bba48b400fab4ceaf3e6cddb5ffc0e30f1f0d4fd3bb886b22e"
+        "samples_sha256": "5ea9c348fe0a20bba48b400fab4ceaf3e6cddb5ffc0e30f1f0d4fd3bb886b22e",
+        "reasoning_expert_weight": 0.75
       },
       {
         "id": "opd-fusion-base-budget-step509-dev-20261028",
-        "label": "Mixed-domain RL · step 509",
+        "label": "Joint RL Model",
         "ske_accuracy": 0.6907487623762376,
         "world_success": 0.7572383073496659,
         "world_raw_score": 60.20601336302895,
@@ -177,7 +180,7 @@
       },
       {
         "id": "opd-fusion-merge050-mixed509-050-dev-recovery-20261106",
-        "label": "Two-stage linear merge",
+        "label": "Hierarchical Linear Fusion",
         "ske_accuracy": 0.7117883663366337,
         "world_success": 0.767260579064588,
         "world_raw_score": 60.79175946547884,
@@ -192,7 +195,7 @@
       },
       {
         "id": "opd-fusion-ties-d020-l100-dev-20261106",
-        "label": "Specialist merge · TIES",
+        "label": "Conflict-Aware Expert Fusion",
         "ske_accuracy": 0.724009900990099,
         "world_success": 0.7756124721603563,
         "world_raw_score": 66.11469933184856,
@@ -207,7 +210,7 @@
       },
       {
         "id": "opd-fusion-ties020-mixed509-world-recovery-20261107",
-        "label": "Final two-route merge · Xinghe",
+        "label": "Xinghe-X1-4B",
         "ske_accuracy": 0.7320544554455446,
         "world_success": 0.7778396436525612,
         "world_raw_score": 62.28897550111358,
@@ -220,7 +223,14 @@
         },
         "ske_sample_ids_sha256": "e247dfe0c1047a8aff9b13ab19e59d50916da4e26e4d9a59c99cf2c8442f5223"
       }
-    ]
+    ],
+    "variant_definitions": {
+      "Linear Expert Fusion": "Equal-weight linear interpolation of the Reasoning and Agentic experts unless alpha is specified.",
+      "Conflict-Aware Expert Fusion": "TIES fusion of the Reasoning and Agentic expert task vectors.",
+      "Joint RL Model": "A model trained jointly on mixed Reasoning and Agentic tasks.",
+      "Hierarchical Linear Fusion": "Equal-weight linear expert fusion followed by equal-weight linear fusion with the joint RL model.",
+      "Xinghe-X1-4B": "Final fusion of the conflict-aware expert fusion model and the joint RL model."
+    }
   },
   "implementation_sha256": {
     "science_reward.py": "d6c97cf4dc2be735d125f8fbddf93ce4b17952347f1c8c0764bd50d880e6afa9",

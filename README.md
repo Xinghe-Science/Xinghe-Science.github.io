@@ -42,6 +42,8 @@ The website adaptation uses **CC BY-SA 4.0**. Bulma retains its MIT license. See
 
 ## Technical notes
 
-[Technical notes](https://xinghe-science.github.io/technical-notes.html) describe the two training routes, efficiency-aware GRPO objective, response-length study, and development-set fusion comparisons. Archived metrics and provenance are in `data/training-experiments.json`. These studies use different evaluation protocols from the final model comparison.
+[Technical notes](https://xinghe-science.github.io/technical-notes.html) describe the two training routes, CGE-GRPO (Correctness-Gated Efficiency GRPO) objective, response-length study, and development-set fusion comparisons. Archived metrics and provenance are in `data/training-experiments.json`. These studies use different evaluation protocols from the final model comparison.
 
 Model positioning: an edge-oriented scientific foundation model, with Xinghe post-training performed entirely on Huawei Ascend accelerators. The specialist routes are Reasoning RL (SciKnowEval) and Agentic RL (ScienceWorld). Model openness and API evaluation access are reported separately.
+
+CGE-GRPO names the existing correctness-gated, group-relative efficiency estimator: keep the verifier reward and GRPO normalization, then add a capped length-rank bonus only to correct responses, without renormalizing. The technical notes include baseline equations, the bounded bonus, and a worked example.

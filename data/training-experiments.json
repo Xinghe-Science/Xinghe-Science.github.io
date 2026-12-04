@@ -123,7 +123,7 @@
       },
       {
         "id": "merge025",
-        "label": "Linear specialists \u00b7 25:75",
+        "label": "Linear specialists · 25:75",
         "ske_accuracy": 0.6141707920792079,
         "world_success": 0.7839643652561247,
         "world_raw_score": 67.3207126948775,
@@ -136,7 +136,7 @@
       },
       {
         "id": "merge050",
-        "label": "Linear specialists \u00b7 50:50",
+        "label": "Linear specialists · 50:50",
         "ske_accuracy": 0.6922957920792079,
         "world_success": 0.7422048997772829,
         "world_raw_score": 59.67538975501114,
@@ -149,7 +149,7 @@
       },
       {
         "id": "merge075",
-        "label": "Linear specialists \u00b7 75:25",
+        "label": "Linear specialists · 75:25",
         "ske_accuracy": 0.724319306930693,
         "world_success": 0.4916481069042316,
         "world_raw_score": 23.767260579064587,
@@ -162,7 +162,7 @@
       },
       {
         "id": "opd-fusion-base-budget-step509-dev-20261028",
-        "label": "Mixed-domain RL \u00b7 step 509",
+        "label": "Mixed-domain RL · step 509",
         "ske_accuracy": 0.6907487623762376,
         "world_success": 0.7572383073496659,
         "world_raw_score": 60.20601336302895,
@@ -192,7 +192,7 @@
       },
       {
         "id": "opd-fusion-ties-d020-l100-dev-20261106",
-        "label": "Specialist merge \u00b7 TIES",
+        "label": "Specialist merge · TIES",
         "ske_accuracy": 0.724009900990099,
         "world_success": 0.7756124721603563,
         "world_raw_score": 66.11469933184856,
@@ -207,7 +207,7 @@
       },
       {
         "id": "opd-fusion-ties020-mixed509-world-recovery-20261107",
-        "label": "Final two-route merge \u00b7 Xinghe",
+        "label": "Final two-route merge · Xinghe",
         "ske_accuracy": 0.7320544554455446,
         "world_success": 0.7778396436525612,
         "world_raw_score": 62.28897550111358,
@@ -226,5 +226,20 @@
     "science_reward.py": "d6c97cf4dc2be735d125f8fbddf93ce4b17952347f1c8c0764bd50d880e6afa9",
     "run_sciknoweval_grpo_efficiency_ramp_200.sh": "c89ec076e6323ebcaab64c1ab0ba9b86bdc5105acaefd19470984458bdec78a9",
     "core_algos.py": "d0fd036cff639b6d741efed3fcc6f27fe20a5e66a9efde780e25b439ee7bf3f1"
+  },
+  "algorithm": {
+    "name": "CGE-GRPO",
+    "full_name": "Correctness-Gated Efficiency GRPO",
+    "scope": "Project-specific name for the implemented GRPO variant, not a claim of algorithm-name uniqueness or published novelty.",
+    "implementation_estimator": "grpo_group_relative_length",
+    "base_advantage": "(r_i - mean_g(r)) / (std_g(r) + 1e-6)",
+    "modified_advantage": "A_i_GRPO + indicator(r_i >= 0.90) * beta_t * q_i",
+    "correct_threshold": 0.9,
+    "max_added_advantage": 0.03,
+    "warmup_updates": 10,
+    "ramp_updates": 40,
+    "normalization": "Normalize original verifier scores first; add bounded efficiency bonus afterward; no renormalization.",
+    "rank_scope": "Correct responses to the same question; average ranks for ties; no bonus with fewer than two correct responses or all equal correct-response lengths.",
+    "grpo_reference": "https://arxiv.org/html/2402.03300v3#S4.SS1.SSS2"
   }
 }

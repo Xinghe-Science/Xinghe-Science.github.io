@@ -24,7 +24,7 @@ Open [the local preview](http://127.0.0.1:4173/).
 
 ## Evaluation conventions
 
-Primary results use **all 1,819 ScienceWorld easy test episodes** and the project's **405-question SciKnowEval L3 holdout**, with one sample per question. The development ablation is separately labeled: 1,796 World dev episodes and 404 SciKnowEval questions with 16 samples each.
+The primary comparison contains seven models. Archived Xinghe, Spark, and MiniCPM results use **all 1,819 ScienceWorld easy test episodes** and the project's **405-question SciKnowEval L3 holdout**, with one sample per question. DeepSeek, GPT, Claude, and Qwen figures are additional comparison scores supplied by the Xinghe team; per-model decoding and SciKnowEval question-count metadata are not included in the current snapshot. The page and JSON label that provenance explicitly. The development ablation is separately labeled: 1,796 World dev episodes and 404 SciKnowEval questions with 16 samples each.
 
 The ScienceWorld action loop and termination logic are shared; Xinghe uses its archived canonical Qwen-prefix adapter, while Spark and MiniCPM use their native chat templates. The page discloses this distinction. SciKnowEval scores use strict A–D extraction, including missing or invalid answers as errors. Format-failure counts are displayed alongside the results.
 

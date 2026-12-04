@@ -4,17 +4,24 @@
 // and table share one source of truth even when JavaScript is unavailable.
 const resultRows = [...document.querySelectorAll(".results-table tr[data-model]")];
 const chart = document.querySelector("#bar-chart");
+function markHighestScore(metric) {
+  const highest = Math.max(...resultRows.map(row => Number(row.dataset[metric])));
+  chart.querySelectorAll(".bar-row").forEach((bar, index) => {
+    bar.classList.toggle("is-best", Number(resultRows[index].dataset[metric]) === highest);
+  });
+}
+markHighestScore("world");
 const metricContent = {
   world: {
-    measure: "Task success rate (%)", split: "1,819 test episodes · easy",
+    measure: "Task success rate (%)", split: "1,819 test episodes · see source notes",
     heading: "Turning instructions<br>into completed tasks.",
     description: "ScienceWorld measures goal-directed interaction in a text-based science environment. Success requires an environment score of 100.",
     value: "1,306", valueLabel: "successful Xinghe episodes", count: "30", countLabel: "ScienceWorld task types"
   },
   ske: {
-    measure: "Answer accuracy (%)", split: "405 L3 holdout questions · n = 1",
+    measure: "Answer accuracy (%)", split: "Reported comparison · see source notes",
     heading: "Scientific knowledge,<br>one question at a time.",
-    description: "SciKnowEval L3 evaluates multiple-choice questions in biology, chemistry, materials, and physics. Strict answer extraction is included in the score.",
+    description: "SciKnowEval covers scientific question answering. Xinghe’s archived result uses a 405-question L3 holdout with strict answer extraction; source-specific settings are documented below.",
     value: "305", valueLabel: "correct Xinghe answers", count: "4", countLabel: "scientific subject areas"
   }
 };
@@ -33,6 +40,7 @@ document.querySelectorAll(".metric-tab").forEach(button => {
       bar.querySelector(".bar-heading strong").textContent = `${value.toFixed(2)}%`;
       bar.querySelector(".bar-fill").style.setProperty("--value", `${value}%`);
     });
+    markHighestScore(metric);
     document.querySelector("#chart-measure").textContent = content.measure;
     document.querySelector("#chart-split").textContent = content.split;
     document.querySelector("#metric-heading").innerHTML = content.heading;

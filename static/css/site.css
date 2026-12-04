@@ -43,6 +43,15 @@ html{scroll-behavior:smooth;scroll-padding-top:96px}body{font-family:var(--sans)
 .implementation-body .method-details{margin-top:25px}
 .implementation-body .equation-note{margin-top:28px}
 .merge-node strong{font-size:23px}
+.bar-row.api .bar-fill{background:#829bad}
+.bar-row.is-best .bar-heading strong{font-weight:700}
+.model-category{display:block;font-family:var(--sans);font-size:12px;font-weight:400;color:#60766b;margin-bottom:5px}
+.source-marker{font-size:11px;color:#657d70;margin-left:2px}
+.best-score{font-weight:700!important}
+.comparison-provenance{font-size:13px;color:#5f7569;line-height:1.9;margin:18px 0 8px}
+.evaluation-context{display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.api-dot-label{fill:#496b87;font-size:11px}
+@media(max-width:640px){.model-category{font-size:11px}.comparison-provenance{font-size:12px}}
 .pipeline-base,.pipeline-branches,.final-merge{position:relative;z-index:1}
 .method-figure.has-connectors .merge-track:before,.method-figure.has-connectors .mixed-track:before,.method-figure.has-connectors .output-node:before{display:none}
 @media(max-width:820px){.method-connections{display:none}.method-figure.has-connectors .merge-track:before,.method-figure.has-connectors .mixed-track:before,.method-figure.has-connectors .output-node:before{display:block}}
@@ -55,6 +64,6 @@ html{scroll-behavior:smooth;scroll-padding-top:96px}body{font-family:var(--sans)
   .results-table:not(.ablation-table) tbody td{padding:8px 10px 12px;font-size:19px}
   .results-table:not(.ablation-table) tbody td:before{display:block;font-family:var(--sans);font-size:11px;color:#62796b;margin-bottom:6px}
   .results-table:not(.ablation-table) tbody td:nth-of-type(1):before{content:"ScienceWorld test"}
-  .results-table:not(.ablation-table) tbody td:nth-of-type(2):before{content:"SciKnowEval holdout"}
+  .results-table:not(.ablation-table) tbody td:nth-of-type(2):before{content:"SciKnowEval"}
   .results-table:not(.ablation-table) tbody td>span{font-size:11px!important;margin-top:6px}
 }

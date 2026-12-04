@@ -39,3 +39,7 @@ Serve the `main` branch from `/ (root)` in the repository's Pages settings. `.no
 ## Attribution and licensing
 
 The website adaptation uses **CC BY-SA 4.0**. Bulma retains its MIT license. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Model weights and third-party models have their own terms; the website license does not license those weights.
+
+## Technical notes
+
+[Technical notes](https://xinghe-science.github.io/technical-notes.html) describe the two training routes, efficiency-aware GRPO objective, response-length study, and development-set fusion comparisons. Archived metrics and provenance are in `data/training-experiments.json`. These studies use different evaluation protocols from the final model comparison.

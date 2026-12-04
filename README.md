@@ -47,3 +47,5 @@ The website adaptation uses **CC BY-SA 4.0**. Bulma retains its MIT license. See
 Model positioning: an edge-oriented scientific foundation model, with Xinghe post-training performed entirely on Huawei Ascend accelerators. The specialist routes are Reasoning RL (SciKnowEval) and Agentic RL (ScienceWorld). Model openness and API evaluation access are reported separately.
 
 CGE-GRPO names the existing correctness-gated, group-relative efficiency estimator: keep the verifier reward and GRPO normalization, then add a capped length-rank bonus only to correct responses, without renormalizing. The technical notes include baseline equations, the bounded bonus, and a worked example.
+
+The CGE-GRPO method section uses symbolic hyperparameters and numbered equations for conditional rank estimation, decoupled advantage shaping, and the token-level policy objective. It includes structural properties, normalization analysis, and algorithm pseudocode; instantiated settings remain in the reproducibility snapshot.

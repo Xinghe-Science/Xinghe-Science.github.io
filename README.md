@@ -49,3 +49,5 @@ Model positioning: an edge-oriented scientific foundation model, with Xinghe pos
 CGE-GRPO names the existing correctness-gated, group-relative efficiency estimator: keep the verifier reward and GRPO normalization, then add a capped length-rank bonus only to correct responses, without renormalizing. The technical notes include baseline equations, the bounded bonus, and a worked example.
 
 The CGE-GRPO method section uses symbolic hyperparameters and numbered equations for conditional rank estimation, decoupled advantage shaping, and the token-level policy objective. It includes structural properties, normalization analysis, and algorithm pseudocode; instantiated settings remain in the reproducibility snapshot.
+
+Training-trend figures are explicitly schematic: curves are hand-shaped Bezier paths, and only marked checkpoint values use archived metrics. They do not encode matched update counts or compute. Regenerate the responsive SVGs with `python scripts/render_training_trends.py` (requires Matplotlib).

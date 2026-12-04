@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Xinghe-X1-4B · Scientific knowledge meets action</title>
-  <meta name="description" content="Meet Xinghe-X1-4B, a compact scientific model combining knowledge and interactive problem solving through specialist post-training and two-stage TIES merging.">
+  <meta name="description" content="Meet Xinghe-X1-4B, a compact scientific model combining knowledge and interactive problem solving through specialist post-training, reinforcement learning, and capability integration.">
   <meta name="theme-color" content="#112d32">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Xinghe-X1-4B · Scientific knowledge meets action">
@@ -43,7 +43,7 @@
           <p class="eyebrow"><span class="tiny-star" aria-hidden="true">✦</span> USTC-AGI <span class="eyebrow-divider">/</span> SCIENCE MODEL SERIES</p>
           <h1 class="publication-title" id="model-title">Xinghe-X1<span class="size-label">4B</span></h1>
           <p class="hero-statement">Scientific knowledge.<br><em>Scientific action.</em></p>
-          <p class="hero-description">A compact model bringing scientific question answering and interactive problem solving into one checkpoint. Built with specialist post-training and two-stage TIES merging.</p>
+          <p class="hero-description">A compact model bringing scientific question answering and interactive problem solving into one checkpoint. Developed through specialist post-training, reinforcement learning, and capability integration.</p>
           <div class="publication-links hero-actions">
             <a class="button primary-button" href="https://huggingface.co/USTC-AGI/Xinghe-X1-4B" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🤗</span> Get the model</a>
             <a class="button secondary-button" href="#evaluation">Explore results</a>
@@ -75,25 +75,28 @@
       <div class="hero-results page-width">
         <div><strong>71.80<span>%</span></strong><p>ScienceWorld <span>Full test · 1,819 episodes</span></p></div>
         <div><strong>75.31<span>%</span></strong><p>SciKnowEval L3 <span>Holdout · 405 questions</span></p></div>
-        <div class="release-note"><span class="release-symbol" aria-hidden="true">✧</span><p><strong>One checkpoint.<br>Two specialist domains.</strong><span>BF16 · two-stage TIES merging</span></p></div>
+        <div class="release-note"><span class="release-symbol" aria-hidden="true">✧</span><p><strong>One checkpoint.<br>Two specialist domains.</strong><span>BF16 · knowledge–action integration</span></p></div>
       </div>
     </section>
 
     <section class="section research-section" id="method" aria-labelledby="method-title">
       <div class="page-width">
-        <div class="section-intro"><div><p class="eyebrow">THE APPROACH</p><h2 id="method-title">Specialize. Align. <em>Merge.</em></h2></div><p>Scientific knowledge and environment interaction call for different skills. Xinghe brings their specialist updates together with a shared base and two stages of weight merging.</p></div>
-        <div class="method-figure" role="group" aria-label="Xinghe training and merging pipeline">
+        <div class="section-intro"><div><p class="eyebrow">THE APPROACH</p><h2 id="method-title">Specialize. Learn. <em>Integrate.</em></h2></div><p>Scientific knowledge and environment interaction call for different skills. Xinghe develops complementary specialists, refines their skills through task feedback, and integrates their capabilities into one model.</p></div>
+        <div class="method-figure" role="group" aria-label="Xinghe specialist training and capability integration pipeline">
           <div class="pipeline-base"><span class="node-kicker">COMMON INITIALIZATION</span><strong>Qwen3.5-4B</strong><span>Shared reference weights</span></div>
           <div class="pipeline-split" aria-hidden="true"><span></span></div>
           <div class="pipeline-branches">
-            <div class="expert-stack"><div class="expert-node knowledge-node"><span class="node-symbol" aria-hidden="true">✧</span><div><span class="node-kicker">KNOWLEDGE SPECIALIST</span><strong>Scientific question answering</strong><span>SciKnowEval · GRPO</span></div></div><div class="expert-node action-node"><span class="node-symbol" aria-hidden="true">⌘</span><div><span class="node-kicker">INTERACTION SPECIALIST</span><strong>Scientific environment tasks</strong><span>ScienceWorld · SFT + GRPO</span></div></div></div>
-            <div class="merge-track"><span class="connector-label">specialist updates</span><div class="merge-node"><span class="node-kicker">FIRST MERGE</span><strong>TIES</strong><span>Dual-specialist checkpoint</span></div></div>
-            <div class="mixed-track"><span class="connector-label">joint-domain training</span><div class="mixed-node"><span class="node-kicker">MIXED-DOMAIN GRPO</span><strong>Joint knowledge + action</strong><span>Training checkpoint · step 509</span></div></div>
+            <div class="expert-stack"><div class="expert-node knowledge-node"><span class="node-symbol" aria-hidden="true">✧</span><div><span class="node-kicker">KNOWLEDGE SPECIALIST</span><strong>Scientific question answering</strong><span>Scientific knowledge and reasoning</span></div></div><div class="expert-node action-node"><span class="node-symbol" aria-hidden="true">⌘</span><div><span class="node-kicker">INTERACTION SPECIALIST</span><strong>Scientific environment tasks</strong><span>Goal-directed environment interaction</span></div></div></div>
+            <div class="merge-track"><span class="connector-label">complementary expertise</span><div class="merge-node"><span class="node-kicker">EXPERT COLLABORATION</span><strong>Combine expertise</strong><span>Knowledge and interaction skills</span></div></div>
+            <div class="mixed-track"><span class="connector-label">joint-domain training</span><div class="mixed-node"><span class="node-kicker">JOINT-DOMAIN LEARNING</span><strong>Reinforcement learning</strong><span>Feedback across knowledge and action</span></div></div>
           </div>
-          <div class="final-merge"><div class="final-merge-label"><span class="node-kicker">SECOND TIES MERGE</span><span>Both updates are anchored to the same base</span></div><div class="output-node"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 1 22 14 35 18 22 22 18 35 14 22 1 18 14 14Z" fill="currentColor"/></svg><div><strong>Xinghe-X1-4B</strong><span>A single BF16 checkpoint for inference</span></div><span class="output-tag">FINAL MODEL</span></div></div>
+          <div class="final-merge"><div class="final-merge-label"><span class="node-kicker">CAPABILITY INTEGRATION</span><span>Specialist expertise and joint learning in one model</span></div><div class="output-node"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 1 22 14 35 18 22 22 18 35 14 22 1 18 14 14Z" fill="currentColor"/></svg><div><strong>Xinghe-X1-4B</strong><span>A single BF16 checkpoint for inference</span></div><span class="output-tag">FINAL MODEL</span></div></div>
         </div>
+        <div class="method-details"><article><span class="method-verb">Specialize</span><h3>Develop complementary skills</h3><p>Task-specific post-training builds expertise in scientific question answering and goal-directed environment interaction.</p></article><article><span class="method-verb">Learn</span><h3>Improve through feedback</h3><p>Reinforcement learning refines reasoning and action selection through task feedback, including joint training across both domains.</p></article><article><span class="method-verb">Integrate</span><h3>Bring capabilities together</h3><p>Specialist expertise and joint-domain learning are consolidated into a single checkpoint for scientific knowledge and interaction tasks.</p></article></div>
+        <details class="protocol-details implementation-details"><summary>Training &amp; capability integration details <span aria-hidden="true">+</span></summary><div class="implementation-body"><p>The knowledge specialist uses GRPO; the interaction specialist uses supervised fine-tuning followed by GRPO. A separate mixed-domain GRPO run supplies a joint knowledge-and-action checkpoint at step 509.</p><p>Capability integration uses two stages of TIES weight merging: the first combines the two specialists; the second combines that result with the mixed-domain checkpoint. Both stages use the same shared base as their reference.</p>
         <div class="method-details"><article><span class="method-verb">Trim</span><h3>Keep salient updates</h3><p>Globally trim each task vector with a target density of 0.2. Updates tied at the magnitude threshold are retained.</p></article><article><span class="method-verb">Elect</span><h3>Resolve conflicting signs</h3><p>Use signed update mass to choose the direction at each coordinate before combining specialist information.</p></article><article><span class="method-verb">Merge</span><h3>Consolidate the expertise</h3><p>Average sign-aligned, nonzero updates and add them to the common base with a merge scale of λ = 1.</p></article></div>
         <div class="equation-note"><span>THE FINAL UPDATE</span><p>θ<sub>X1</sub> = θ<sub>base</sub> + TIES(Δ<sub>dual-specialist</sub>, Δ<sub>mixed</sub>; d = 0.2, λ = 1)</p><a href="https://github.com/prateeky2806/ties-merging" target="_blank" rel="noopener noreferrer">TIES method reference</a></div>
+        </div></details>
       </div>
     </section>
 

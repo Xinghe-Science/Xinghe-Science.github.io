@@ -55,7 +55,8 @@
         "reported_percent": 69.05
       },
       "openness": "open-source",
-      "evaluation_access": "API"
+      "evaluation_access": "API",
+      "display_name": "DeepSeek-V4.1-Flash"
     },
     {
       "name": "gpt-6.1-sol",
@@ -74,7 +75,8 @@
         "reported_percent": 77.28
       },
       "openness": "proprietary",
-      "evaluation_access": "API"
+      "evaluation_access": "API",
+      "display_name": "GPT-6.1-Sol"
     },
     {
       "name": "claude-opus-5-5",
@@ -93,7 +95,8 @@
         "reported_percent": 81.98
       },
       "openness": "proprietary",
-      "evaluation_access": "API"
+      "evaluation_access": "API",
+      "display_name": "Claude-Opus-5-5"
     },
     {
       "name": "Qwen3.5-4B",
@@ -110,7 +113,8 @@
         "count": null,
         "accuracy": 0.5583,
         "reported_percent": 55.83
-      }
+      },
+      "display_name": "Qwen3.5-4B"
     },
     {
       "name": "Spark-X2.6-4B",
@@ -136,7 +140,8 @@
         }
       },
       "category": "Open-weight baseline",
-      "source": "archived_complete_run"
+      "source": "archived_complete_run",
+      "display_name": "Spark-X2.6-4B"
     },
     {
       "name": "MiniCPM3-4B",
@@ -162,7 +167,8 @@
         }
       },
       "category": "Open-weight baseline",
-      "source": "archived_complete_run"
+      "source": "archived_complete_run",
+      "display_name": "MiniCPM3-4B"
     },
     {
       "name": "Xinghe-X1-4B",
@@ -188,7 +194,8 @@
         }
       },
       "category": "Our model",
-      "source": "archived_complete_run"
+      "source": "archived_complete_run",
+      "display_name": "Xinghe-X1-4B"
     }
   ],
   "development_ablation": {

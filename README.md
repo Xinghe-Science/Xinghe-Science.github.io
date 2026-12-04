@@ -1,3 +1,41 @@
 # Xinghe-Science.github.io
 
-Source repository for the Xinghe Science website.
+The project homepage for **[USTC-AGI/Xinghe-X1-4B](https://huggingface.co/USTC-AGI/Xinghe-X1-4B)**, a 4B-class scientific model combining knowledge and interactive problem solving.
+
+Built as a static GitHub Pages website, adapting the [Academic Project Page Template](https://github.com/eliahuhorwitz/Academic-project-page-template) and its Bulma foundation. No build step, external JavaScript, or package installation is needed to serve the page.
+
+## Local preview
+
+```bash
+python3 -m http.server 4173 --bind 127.0.0.1
+```
+
+Open [the local preview](http://127.0.0.1:4173/).
+
+## Contents
+
+- `index.html`: model introduction, method, results, recorded example, and setup instructions.
+- `static/css/site.css`: responsive Xinghe styling.
+- `static/css/vendor/bulma.min.css`: locally hosted template framework.
+- `static/js/site.js`: benchmark selection, trajectory replay, command tabs, copy buttons, and mobile navigation.
+- `data/evaluation.json`: public evaluation snapshot, settings, source revisions, and weight hashes.
+- `data/scienceworld-trace.json`: an actual saved test trajectory used by the replay.
+- `static/images/`: original Xinghe favicon and social preview assets.
+
+## Evaluation conventions
+
+Primary results use **all 1,819 ScienceWorld easy test episodes** and the project's **405-question SciKnowEval L3 holdout**, with one sample per question. The development ablation is separately labeled: 1,796 World dev episodes and 404 SciKnowEval questions with 16 samples each.
+
+The ScienceWorld action loop and termination logic are shared; Xinghe uses its archived canonical Qwen-prefix adapter, while Spark and MiniCPM use their native chat templates. The page discloses this distinction. SciKnowEval scores use strict A–D extraction, including missing or invalid answers as errors. Format-failure counts are displayed alongside the results.
+
+The published Xinghe checkpoint's five safetensor shard SHA256 hashes were verified against the archived, evaluated checkpoint. The site does not claim a general leaderboard ranking or statistical significance from these single-run results.
+
+To update results, edit both `data/evaluation.json` and the matching table / default chart in `index.html`. The interactive chart reads its values from that accessible HTML table. The real trajectory JSON and its replay in `static/js/site.js` should also stay in sync.
+
+## GitHub Pages
+
+Serve the `main` branch from `/ (root)` in the repository's Pages settings. `.nojekyll` keeps the site buildless. The intended public URL is [xinghe-science.github.io](https://xinghe-science.github.io/).
+
+## Attribution and licensing
+
+The website adaptation uses **CC BY-SA 4.0**. Bulma retains its MIT license. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Model weights and third-party models have their own terms; the website license does not license those weights.

@@ -1,0 +1,156 @@
+{
+  "last_verified": "2026-12-04",
+  "model_weight_sha256": {
+    "model-ties-00001.safetensors": "d99e48419ccd1d41c55fc2b97e0e77be39f6487b98b6da8cdc5953a556da3623",
+    "model-ties-00002.safetensors": "2b5bb5c7467bffbba05c41348fd57933113ddeb8aa4cf76876735fd24f976365",
+    "model-ties-00003.safetensors": "1aa3b8b4917851846d53da07c6acce903a65306000e70bd96e00ab241ca3aa1b",
+    "model-ties-00004.safetensors": "6cd5fca8e058908c996c739e58616fc8de9195be3fd41ec2d1e65308d704f8c6",
+    "model-ties-00005.safetensors": "7741f0f0624591dbe389123acae743c7b57d23be20a3d1738e2ca711e5a3734e"
+  },
+  "protocol": {
+    "ScienceWorld": {
+      "split": "test",
+      "count": 1819,
+      "simplifications": "easy",
+      "max_steps": 40,
+      "max_action_tokens": 64,
+      "max_context_tokens": 16384,
+      "temperature": 0,
+      "harness": "grammar-state-v2-native-chat-eval-v1"
+    },
+    "SciKnowEval": {
+      "split": "L3 holdout",
+      "count": 405,
+      "num_rollouts": 1,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "max_output_tokens": 8192,
+      "max_context_tokens": 16384,
+      "thinking": false,
+      "scoring": "frozen strict answer extraction; missing A-D answers count as incorrect"
+    }
+  },
+  "notes": [
+    "Xinghe uses the archived canonical Qwen-prefix ScienceWorld harness; peers use official native chat templates with the same core task interaction and termination logic.",
+    "Strict A-D extraction is part of the SciKnowEval score; invalid or missing answers count as incorrect.",
+    "Single-run results. No confidence intervals or statistical significance claims.",
+    "The 405-question SciKnowEval L3 holdout is not the entire SciKnowEval benchmark."
+  ],
+  "models": [
+    {
+      "name": "Xinghe-X1-4B",
+      "repo": "USTC-AGI/Xinghe-X1-4B",
+      "revision": "1e311e048045d0dc7e6fbb12ac332f47bdf5ea33",
+      "scienceworld": {
+        "count": 1819,
+        "successes": 1306,
+        "success_rate": 0.7179769103903244,
+        "mean_score_raw": 58.12754260582738,
+        "harness": "grammar-state-v2-canonical-prefix-eval-v1"
+      },
+      "sciknoweval": {
+        "count": 405,
+        "correct": 305,
+        "accuracy": 0.7530864197530864,
+        "format_failures": 0,
+        "subjects": {
+          "sciknoweval_l3_mcq_holdout/Biology": 0.4666666666666667,
+          "sciknoweval_l3_mcq_holdout/Chemistry": 0.7655502392344498,
+          "sciknoweval_l3_mcq_holdout/Material": 0.7191011235955056,
+          "sciknoweval_l3_mcq_holdout/Physics": 0.8701298701298701
+        }
+      }
+    },
+    {
+      "name": "Spark-X2.6-4B",
+      "repo": "XHToken/Spark-X2.6-4B",
+      "revision": "3460bfa88f2098db7c802d3c6b367950e81bd664",
+      "scienceworld": {
+        "count": 1819,
+        "successes": 362,
+        "success_rate": 0.19901044529961517,
+        "mean_score_raw": -38.21825178669599,
+        "harness": "grammar-state-v2-native-chat-eval-v1"
+      },
+      "sciknoweval": {
+        "count": 405,
+        "correct": 209,
+        "accuracy": 0.5160493827160494,
+        "format_failures": 94,
+        "subjects": {
+          "sciknoweval_l3_mcq_holdout/Biology": 0.2,
+          "sciknoweval_l3_mcq_holdout/Chemistry": 0.47368421052631576,
+          "sciknoweval_l3_mcq_holdout/Material": 0.6404494382022472,
+          "sciknoweval_l3_mcq_holdout/Physics": 0.6103896103896104
+        }
+      }
+    },
+    {
+      "name": "MiniCPM3-4B",
+      "repo": "openbmb/MiniCPM3-4B",
+      "revision": "d6b14ddaefdb11c624dd75c3c779549bc90b08cb",
+      "scienceworld": {
+        "count": 1819,
+        "successes": 66,
+        "success_rate": 0.03628367234744365,
+        "mean_score_raw": -6.680593732820231,
+        "harness": "grammar-state-v2-native-chat-eval-v1"
+      },
+      "sciknoweval": {
+        "count": 405,
+        "correct": 102,
+        "accuracy": 0.2518518518518518,
+        "format_failures": 192,
+        "subjects": {
+          "sciknoweval_l3_mcq_holdout/Biology": 0.2,
+          "sciknoweval_l3_mcq_holdout/Chemistry": 0.22488038277511962,
+          "sciknoweval_l3_mcq_holdout/Material": 0.29213483146067415,
+          "sciknoweval_l3_mcq_holdout/Physics": 0.2987012987012987
+        }
+      }
+    }
+  ],
+  "development_ablation": {
+    "ske_questions": 404,
+    "ske_samples_per_question": 16,
+    "world_episodes": 1796,
+    "world_simplifications": "easy",
+    "checkpoints": [
+      {
+        "name": "Shared base",
+        "ske_accuracy_percent": 55.83,
+        "world_success_percent": 23.05
+      },
+      {
+        "name": "Knowledge specialist",
+        "ske_accuracy_percent": 72.73,
+        "world_success_percent": 17.15
+      },
+      {
+        "name": "Interaction specialist",
+        "ske_accuracy_percent": 54.44,
+        "world_success_percent": 79.12
+      },
+      {
+        "name": "Linear 50/50 specialist merge",
+        "ske_accuracy_percent": 69.23,
+        "world_success_percent": 74.22
+      },
+      {
+        "name": "First TIES merge",
+        "ske_accuracy_percent": 72.4,
+        "world_success_percent": 77.56
+      },
+      {
+        "name": "Mixed GRPO step 509",
+        "ske_accuracy_percent": 69.07,
+        "world_success_percent": 75.72
+      },
+      {
+        "name": "Second TIES merge",
+        "ske_accuracy_percent": 73.21,
+        "world_success_percent": 77.78
+      }
+    ]
+  }
+}

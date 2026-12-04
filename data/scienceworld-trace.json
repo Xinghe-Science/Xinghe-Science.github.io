@@ -1,0 +1,51 @@
+{
+  "model": "USTC-AGI/Xinghe-X1-4B",
+  "dataset": "ScienceWorld",
+  "split": "test",
+  "simplifications": "easy",
+  "task": "measure-melting-point-known-substance",
+  "variation": 328,
+  "harness": "grammar-state-v2-canonical-prefix-eval-v1",
+  "description": "Task: Task Description:\nYour task is to measure the melting point of tin, which is located around the kitchen. First, focus on the thermometer. Next, focus on the tin. If the melting point of tin is above 150.0 degrees celsius, focus on the orange box. If the melting point of tin is below 150.0 degrees celsius, focus on the yellow box. The boxes are located around the kitchen.",
+  "metrics": {
+    "scienceworld_score": 100.0,
+    "scienceworld_success": 1.0,
+    "scienceworld_steps": 4.0,
+    "scienceworld_truncated": 0.0,
+    "scienceworld_context_exhausted": 0.0,
+    "scienceworld_loop_terminated": 0.0,
+    "scienceworld_no_progress_terminated": 0.0,
+    "scienceworld_invalid_actions": 0.0,
+    "scienceworld_rejected_actions": 0.0,
+    "scienceworld_assistant_tokens": 16.0,
+    "scienceworld_context_tokens_max": 2617.0,
+    "scienceworld_valid_action_count_max": 1263.0,
+    "scienceworld_shaped_reward": 1.09
+  },
+  "turns": [
+    {
+      "action": "go kitchen",
+      "result": "You move to the kitchen.",
+      "score": 6.0,
+      "generated_tokens": 3
+    },
+    {
+      "action": "focus on thermometer",
+      "result": "You focus on the thermometer.",
+      "score": 39.0,
+      "generated_tokens": 4
+    },
+    {
+      "action": "focus on tin",
+      "result": "You focus on the tin.",
+      "score": 73.0,
+      "generated_tokens": 4
+    },
+    {
+      "action": "focus on orange box",
+      "result": "You focus on the orange box.",
+      "score": 100.0,
+      "generated_tokens": 5
+    }
+  ]
+}

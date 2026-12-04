@@ -3,9 +3,9 @@
 <path d="m78 35 5 15 15 5-15 5-5 15-5-15-15-5 15-5Z" fill="#176b4d"/>
 <text x="112" y="63" fill="#526e5d" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">USTC-AGI / SCIENCE MODEL SERIES</text>
 <text x="60" y="208" fill="#172f35" font-family="Arial,sans-serif" font-size="82" font-weight="600" letter-spacing="-5">Xinghe-X1-4B</text>
-<text x="64" y="300" fill="#172f35" font-family="Arial,sans-serif" font-size="49" letter-spacing="-1">Scientific knowledge.</text>
-<text x="64" y="360" fill="#176b4d" font-family="Arial,sans-serif" font-size="49" letter-spacing="-1">Scientific action.</text>
-<text x="65" y="432" fill="#5a6e73" font-family="Arial,sans-serif" font-size="21">Scientific post-training. Integrated capabilities. One checkpoint.</text>
+<text x="64" y="300" fill="#172f35" font-family="Arial,sans-serif" font-size="49" letter-spacing="-1">An edge scientific</text>
+<text x="64" y="360" fill="#176b4d" font-family="Arial,sans-serif" font-size="49" letter-spacing="-1">foundation model.</text>
+<text x="65" y="432" fill="#5a6e73" font-family="Arial,sans-serif" font-size="24">Post-trained entirely on Huawei Ascend.</text>
 <g transform="translate(952 292)"><circle r="143" fill="none" stroke="#c4dacf"/><circle r="105" fill="none" stroke="#d9e7df"/><ellipse rx="162" ry="65" transform="rotate(-35)" fill="none" stroke="#8eb59f"/><path d="M0-105 24-24 105 0 24 24 0 105-24 24-105 0-24-24Z" fill="#176b4d"/><circle r="18" fill="#f6faf7"/><circle cx="117" cy="-87" r="6" fill="#176b4d"/><circle cx="-114" cy="92" r="4" fill="#8eb59f"/></g>
 <text x="65" y="584" fill="#176b4d" font-family="Arial,sans-serif" font-size="25" font-weight="600">71.80%</text><text x="177" y="583" fill="#5a6e73" font-family="Arial,sans-serif" font-size="16">ScienceWorld test</text>
 <text x="430" y="584" fill="#176b4d" font-family="Arial,sans-serif" font-size="25" font-weight="600">75.31%</text><text x="544" y="583" fill="#5a6e73" font-family="Arial,sans-serif" font-size="16">SciKnowEval L3 holdout</text>

@@ -30,16 +30,17 @@
     }
   },
   "notes": [
-    "Closed/API and Qwen3.5-4B scores are team-reported comparison values. The detailed archived-run protocol applies only to Xinghe, Spark, and MiniCPM; source-specific settings for the additional rows are not asserted to be identical.",
+    "API-evaluated models and Qwen3.5-4B scores are team-reported comparison values. The detailed archived-run protocol applies only to Xinghe, Spark, and MiniCPM; source-specific settings for the additional rows are not asserted to be identical.",
     "Xinghe uses the archived canonical Qwen-prefix ScienceWorld harness; peers use official native chat templates with the same core task interaction and termination logic.",
     "Strict A-D extraction is part of the SciKnowEval score; invalid or missing answers count as incorrect.",
     "Single-run results. No confidence intervals or statistical significance claims.",
-    "The 405-question SciKnowEval L3 holdout is not the entire SciKnowEval benchmark."
+    "The 405-question SciKnowEval L3 holdout is not the entire SciKnowEval benchmark.",
+    "DeepSeek is open-source and evaluated via API. Model openness and evaluation access mode are separate attributes."
   ],
   "models": [
     {
       "name": "deepseek-v4.1-flash",
-      "category": "Closed / API",
+      "category": "Open-source · evaluated via API",
       "source": "team_reported",
       "source_note": "Comparison scores supplied by the Xinghe team. Detailed per-model decoding and question-count metadata are not included in this snapshot.",
       "repo": null,
@@ -52,11 +53,13 @@
         "count": null,
         "accuracy": 0.6905,
         "reported_percent": 69.05
-      }
+      },
+      "openness": "open-source",
+      "evaluation_access": "API"
     },
     {
       "name": "gpt-6.1-sol",
-      "category": "Closed / API",
+      "category": "Proprietary · evaluated via API",
       "source": "team_reported",
       "source_note": "Comparison scores supplied by the Xinghe team. Detailed per-model decoding and question-count metadata are not included in this snapshot.",
       "repo": null,
@@ -69,11 +72,13 @@
         "count": null,
         "accuracy": 0.7728,
         "reported_percent": 77.28
-      }
+      },
+      "openness": "proprietary",
+      "evaluation_access": "API"
     },
     {
       "name": "claude-opus-5-5",
-      "category": "Closed / API",
+      "category": "Proprietary · evaluated via API",
       "source": "team_reported",
       "source_note": "Comparison scores supplied by the Xinghe team. Detailed per-model decoding and question-count metadata are not included in this snapshot.",
       "repo": null,
@@ -86,7 +91,9 @@
         "count": null,
         "accuracy": 0.8198000000000001,
         "reported_percent": 81.98
-      }
+      },
+      "openness": "proprietary",
+      "evaluation_access": "API"
     },
     {
       "name": "Qwen3.5-4B",

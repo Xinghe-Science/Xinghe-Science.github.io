@@ -51,3 +51,5 @@ CGE-GRPO names the existing correctness-gated, group-relative efficiency estimat
 The CGE-GRPO method section uses symbolic hyperparameters and numbered equations for conditional rank estimation, decoupled advantage shaping, and the token-level policy objective. It includes structural properties, normalization analysis, and algorithm pseudocode; instantiated settings remain in the reproducibility snapshot.
 
 Training-trend figures are explicitly schematic: curves are hand-shaped Bezier paths, and only marked checkpoint values use archived metrics. They do not encode matched update counts or compute. Regenerate the responsive SVGs with `python scripts/render_training_trends.py` (requires Matplotlib).
+
+The fusion study includes archived multi-teacher OPD controls: base initialization, linear-fusion initialization with the same short update budget, and an independent longer-budget run. Homepage rows show the initialization controls; the technical notes and snapshot include all three. These are full development-set evaluations, distinct from the final headline test protocol.

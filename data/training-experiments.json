@@ -164,6 +164,75 @@
         "reasoning_expert_weight": 0.75
       },
       {
+        "id": "opd-fusion-baseinit-step50-dev-20261022",
+        "label": "Multi-Teacher OPD (Base Init.)",
+        "ske_accuracy": 0.5473391089108911,
+        "world_success": 0.5818485523385301,
+        "world_raw_score": 35.886971046770604,
+        "ske_text_tokens_mean": 3378.694152227723,
+        "sources": [
+          "eval/runs/opd-fusion-baseinit-step50-dev-20261022/comparison.json"
+        ],
+        "ske_data_sha256": {
+          "sciknoweval_l3_mcq_validation": "cbefe5c40eb9dd6968f70bd5bc9503a53ba2513cbc91acded09423e1a3738a44"
+        },
+        "ske_sample_ids_sha256": "e247dfe0c1047a8aff9b13ab19e59d50916da4e26e4d9a59c99cf2c8442f5223",
+        "training": {
+          "method": "multi-teacher on-policy distillation",
+          "student_initialization": "Qwen3.5-4B",
+          "updates": 50,
+          "teacher_routing": "Frozen Reasoning and Agentic experts, routed by domain, not logit averaged.",
+          "objective": "Sampled reverse-KL k1 policy-gradient; task rewards used for monitoring only.",
+          "independent_run": true
+        }
+      },
+      {
+        "id": "opd-fusion-step50-dev-20261020",
+        "label": "Multi-Teacher OPD (Fusion Init.)",
+        "ske_accuracy": 0.7006497524752475,
+        "world_success": 0.7850779510022272,
+        "world_raw_score": 66.12249443207126,
+        "ske_text_tokens_mean": 3158.6409344059407,
+        "sources": [
+          "eval/runs/opd-fusion-step50-dev-20261020/comparison.json"
+        ],
+        "ske_data_sha256": {
+          "sciknoweval_l3_mcq_validation": "cbefe5c40eb9dd6968f70bd5bc9503a53ba2513cbc91acded09423e1a3738a44"
+        },
+        "ske_sample_ids_sha256": "e247dfe0c1047a8aff9b13ab19e59d50916da4e26e4d9a59c99cf2c8442f5223",
+        "training": {
+          "method": "multi-teacher on-policy distillation",
+          "student_initialization": "Linear Expert Fusion",
+          "updates": 50,
+          "teacher_routing": "Frozen Reasoning and Agentic experts, routed by domain, not logit averaged.",
+          "objective": "Sampled reverse-KL k1 policy-gradient; task rewards used for monitoring only.",
+          "independent_run": true
+        }
+      },
+      {
+        "id": "opd-fusion-step200-dev-20261021",
+        "label": "Multi-Teacher OPD (Longer Budget)",
+        "ske_accuracy": 0.7042079207920792,
+        "world_success": 0.7477728285077951,
+        "world_raw_score": 58.87305122494432,
+        "ske_text_tokens_mean": 3319.9158415841584,
+        "sources": [
+          "eval/runs/opd-fusion-step200-dev-20261021/comparison.json"
+        ],
+        "ske_data_sha256": {
+          "sciknoweval_l3_mcq_validation": "cbefe5c40eb9dd6968f70bd5bc9503a53ba2513cbc91acded09423e1a3738a44"
+        },
+        "ske_sample_ids_sha256": "e247dfe0c1047a8aff9b13ab19e59d50916da4e26e4d9a59c99cf2c8442f5223",
+        "training": {
+          "method": "multi-teacher on-policy distillation",
+          "student_initialization": "Linear Expert Fusion",
+          "updates": 200,
+          "teacher_routing": "Frozen Reasoning and Agentic experts, routed by domain, not logit averaged.",
+          "objective": "Sampled reverse-KL k1 policy-gradient; task rewards used for monitoring only.",
+          "independent_run": true
+        }
+      },
+      {
         "id": "opd-fusion-base-budget-step509-dev-20261028",
         "label": "Joint RL Model",
         "ske_accuracy": 0.6907487623762376,
@@ -229,7 +298,10 @@
       "Conflict-Aware Expert Fusion": "TIES fusion of the Reasoning and Agentic expert task vectors.",
       "Joint RL Model": "A model trained jointly on mixed Reasoning and Agentic tasks.",
       "Hierarchical Linear Fusion": "Equal-weight linear expert fusion followed by equal-weight linear fusion with the joint RL model.",
-      "Xinghe-X1-4B": "Final fusion of the conflict-aware expert fusion model and the joint RL model."
+      "Xinghe-X1-4B": "Final fusion of the conflict-aware expert fusion model and the joint RL model.",
+      "Multi-Teacher OPD (Base Init.)": "Multi-teacher OPD from the shared base; matched short update budget with Fusion Init.",
+      "Multi-Teacher OPD (Fusion Init.)": "Multi-teacher OPD from equal-weight linear expert fusion; matched short update budget with Base Init.",
+      "Multi-Teacher OPD (Longer Budget)": "An independent, longer-budget multi-teacher OPD run reinitialized from linear expert fusion, not a continuation of the short-budget run."
     }
   },
   "implementation_sha256": {

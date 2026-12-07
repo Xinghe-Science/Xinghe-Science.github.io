@@ -271,5 +271,17 @@
   "its relative efficiency score, and β": "为相对效率分数，β",
   "the scheduled coefficient. The added efficiency term lies in [0, β": "为调度系数。增量效率项位于 [0, β",
   "] and is zero for incorrect responses.": "]，对错误回答为零。",
-  "Read the complete CGE-GRPO formulation and analysis": "阅读 CGE-GRPO 的完整定义与分析（英文）"
+  "Read the complete CGE-GRPO formulation and analysis": "阅读 CGE-GRPO 的完整定义与分析（英文）",
+  "01 / TRAJECTORIES": "01 / 轨迹表示",
+  "Question–response and observation–action histories": "问题回答与观察—动作历史",
+  "Reasoning samples complete responses to the same question. Agentic samples multi-turn trajectories containing observations, model-generated actions, and simulator feedback.": "Reasoning 对同一问题采样完整回答；Agentic 采样包含环境观察、模型动作与模拟器反馈的多轮交互轨迹。",
+  "02 / REWARDS": "02 / 奖励设计",
+  "Verified answers and completed tasks": "答案验证与任务完成",
+  "Reasoning uses answer correctness with a small format reward. Agentic prioritizes task completion, with a bounded partial-progress signal and fewer-step preference for successful trajectories. Repetition or stalled progress incurs a termination penalty.": "Reasoning 以答案正确性为主，辅以少量格式奖励；Agentic 优先奖励任务完成，提供有界的部分进展信号，并鼓励成功轨迹使用更少步骤；重复或持续无进展终止会受到惩罚。",
+  "03 / ADVANTAGES": "03 / 优势计算",
+  "Group-relative outcomes, gated efficiency": "组相对结果与门控效率",
+  "Normalize outcome rewards within each question or task group. For Reasoning, CGE-GRPO then adds a bounded length-efficiency bonus only among correct responses, without renormalizing. Agentic uses the group-relative terminal reward advantage.": "在同一问题或任务的采样组内归一化结果奖励。Reasoning 的 CGE-GRPO 仅为正确回答添加有界长度效率优势，不做二次归一化；Agentic 使用组相对终局奖励优势。",
+  "04 / CREDIT ASSIGNMENT": "04 / 信用分配",
+  "Trajectory-level signals, generated-token updates": "轨迹级信号与生成 token 更新",
+  "Broadcast each trajectory’s advantage to its model-generated tokens and optimize a clipped policy objective. Observations and Harness-inserted turn boundaries are masked out. This is outcome-level supervision, without separate causal credit for individual actions or reasoning steps.": "将每条轨迹的优势广播到模型生成 token，通过裁剪策略目标更新；环境观察与 Harness 补入的回合边界不参与损失。这属于结果级监督，尚未对单个动作或推理步骤进行独立因果归因。"
 }

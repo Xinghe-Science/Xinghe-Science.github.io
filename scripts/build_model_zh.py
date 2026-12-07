@@ -7,7 +7,7 @@ source=(ROOT/'model.html').read_text()
 bar='<div class="language-switch" role="group" aria-label="Language / 语言"><a href="model-zh.html" lang="zh-CN" hreflang="zh-CN">中文</a><a href="model.html" lang="en" hreflang="en" aria-current="page">EN</a></div>'
 if 'class="language-switch"' not in source:source=source.replace('<button class="mobile-menu"',bar+'<button class="mobile-menu"',1)
 if 'hreflang="zh-CN" rel="alternate"' not in source:source=source.replace('</head>','<link hreflang="zh-CN" rel="alternate" href="https://xinghe-science.github.io/model-zh.html"><link hreflang="en" rel="alternate" href="https://xinghe-science.github.io/model.html"></head>')
-source=re.sub(r'site\.(css|js)\?v=[^"\s]+',r'site.\1?v=20261207-recorded1',source)
+source=re.sub(r'site\.(css|js)\?v=[^"\s]+',r'site.\1?v=20261207-rlsummary1',source)
 (ROOT/'model.html').write_text(source)
 # Only translate text nodes outside code, scripts, style and mathematical notation.
 parts=re.split(r'(<[^>]+>)',source);skip=[]
@@ -34,7 +34,5 @@ for metric in ['accuracy','length']:
   filename=f'training-{metric}{size}.svg';asset=(ROOT/'static/images'/filename).read_text()
   for a,b in [('Base','基座'),('Later checkpoint','后期检查点'),('Training progression (schematic)','训练进程（示意）'),('Accuracy (%)','准确率 (%)'),('Mean response tokens','平均输出 tokens')]:asset=asset.replace('>'+a+'<','>'+b+'<')
   dest=filename.replace('.svg','-zh.svg');(ROOT/'static/images'/dest).write_text(asset);zh=zh.replace(filename,dest)
-for metric in ['reasoning-reward','reasoning-length','agentic-success','agentic-score']:
- zh=zh.replace(f'recorded-{metric}-en.svg',f'recorded-{metric}-zh.svg').replace(f'recorded-{metric}-en-mobile.svg',f'recorded-{metric}-zh-mobile.svg')
 (ROOT/'model-zh.html').write_text(zh)
 (ROOT/'static/js/model-zh.js').write_text('"use strict";\nwindow.MODEL_I18N = '+json.dumps(D,ensure_ascii=False)+';\n')

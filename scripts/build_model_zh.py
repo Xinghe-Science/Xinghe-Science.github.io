@@ -7,7 +7,7 @@ source=(ROOT/'model.html').read_text()
 bar='<div class="language-switch" role="group" aria-label="Language / 语言"><a href="model-zh.html" lang="zh-CN" hreflang="zh-CN">中文</a><a href="model.html" lang="en" hreflang="en" aria-current="page">EN</a></div>'
 if 'class="language-switch"' not in source:source=source.replace('<button class="mobile-menu"',bar+'<button class="mobile-menu"',1)
 if 'hreflang="zh-CN" rel="alternate"' not in source:source=source.replace('</head>','<link hreflang="zh-CN" rel="alternate" href="https://xinghe-science.github.io/model-zh.html"><link hreflang="en" rel="alternate" href="https://xinghe-science.github.io/model.html"></head>')
-source=re.sub(r'site\.(css|js)\?v=[^"\s]+',r'site.\1?v=20261207-ack1',source)
+source=re.sub(r'site\.(css|js)\?v=[^"\s]+',r'site.\1?v=20261207-cgecard1',source)
 (ROOT/'model.html').write_text(source)
 # Only translate text nodes outside code, scripts, style and mathematical notation.
 parts=re.split(r'(<[^>]+>)',source);skip=[]

@@ -256,5 +256,20 @@
   "BASELINE RL": "基线 RL",
   "Curves and fluctuations are schematic; markers show archived checkpoint measurements. Horizontal positions do not represent matched training steps or compute. The CGE-GRPO trajectory includes its initial RL training stage.": "曲线及起伏均为示意，标记点为归档检查点实测值。横轴不代表匹配的训练步数或算力预算；CGE-GRPO 路径包括前期强化学习训练。",
   "SciKnowEval · CGE-GRPO": "SciKnowEval · CGE-GRPO",
-  "Baseline RL": "基线 RL"
+  "Baseline RL": "基线 RL",
+  "Correctness-gated efficiency advantage": "正确性门控的效率优势",
+  "CGE advantage equals the normalized outcome reward plus a correctness-gated relative efficiency term": "CGE 优势由组内归一化的正确性项与正确性门控的相对效率项构成",
+  "Outcome term": "正确性项",
+  "Efficiency term": "效率项",
+  "Standardize the verifier reward within each question’s response group to retain the relative correctness signal.": "在同一问题的回答组内对验证器奖励进行标准化，保留相对正确性信号。",
+  "Rank response lengths only among verified-correct answers. Add a scheduled, bounded preference for shorter correct responses after normalization, without renormalizing the combined advantage.": "仅在验证正确的回答中比较响应长度，在归一化后添加有界、逐步启用的效率偏好，鼓励更简洁的正确回答，不对合成优势二次归一化。",
+  "r": "r",
+  "is the verifier reward; μ": "为验证器奖励；μ",
+  "and σ": "和 σ",
+  "are its group mean and standard deviation. S": "分别为组内奖励的均值与标准差。S",
+  "is the verified-correct subset, q": "表示验证正确的回答子集，q",
+  "its relative efficiency score, and β": "为相对效率分数，β",
+  "the scheduled coefficient. The added efficiency term lies in [0, β": "为调度系数。增量效率项位于 [0, β",
+  "] and is zero for incorrect responses.": "]，对错误回答为零。",
+  "Read the complete CGE-GRPO formulation and analysis": "阅读 CGE-GRPO 的完整定义与分析（英文）"
 }

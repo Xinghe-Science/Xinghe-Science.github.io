@@ -14,10 +14,10 @@ document.addEventListener("click", e => { if(!e.target.closest(".site-nav")) clo
 const path = location.pathname.split("/").pop() || "index.html";
 links.querySelectorAll("a").forEach(a=>{if(a.getAttribute("href")===path)a.setAttribute("aria-current","page");});
 const content = {
- plan: {kicker:"PLAN",title:"让目标转化为可执行方案。",description:"结合模型、数据、设备资源和文献依据，形成明确的实验计划，并在执行前检查资源和参数。",items:["查询模型、数据与 NPU 资源","选择训练方法与实验预算","保留方案与方法来源"]},
- train:{kicker:"TRAIN",title:"让训练任务独立、持续地执行。",description:"通过统一任务服务执行已规划的实验。任务记录与对话关联，关闭聊天窗口不影响后台实验。",items:["SFT、RL、OPD 与模型融合","任务排队、执行状态与停止控制","独立保存模型产物和日志"]},
- observe:{kicker:"OBSERVE",title:"让过程信息成为研究记录。",description:"在工作台中查看训练阶段、实际指标与设备采样，并回看任务的轨迹、事件和模型输出。",items:["训练曲线、梯度与学习率记录","NPU 利用率和显存采样","推理轨迹、日志和历史任务"]},
- evaluate:{kicker:"EVALUATE & ITERATE",title:"用评测反馈组织下一轮实验。",description:"根据开发集诊断规划后续候选，通过回归检查决定是否继承模型，并在最终阶段进行独立测试。",items:["前后推理样本与评测对照","记录每轮方法选择与模型谱系","区分开发反馈和最终测试"]}
+ plan:{kicker:"DIAGNOSE & PLAN",title:"从任务要求与错误反馈中形成学习计划。",description:"结合任务目标、开发集错误与文献依据，识别需要改进的能力，再规划数据、学习方法与实验预算。",items:["结合任务需求与开发集错误诊断能力缺口","规划学习目标、训练方法与预算","保留决策依据与文献来源"]},
+ train:{kicker:"ORGANIZE & LEARN",title:"让资源与方法围绕学习目标组织。",description:"连接已注册的模型、教师、数据与计算资源，执行 SFT、RL、OPD 或模型融合实验，并保存候选模型。",items:["查询并检查模型、数据与设备资源","选择已接入的训练或融合方法","保留独立模型产物与实验计划"]},
+ observe:{kicker:"EXPERIENCE & OBSERVATION",title:"把实验过程积累为后续决策依据。",description:"将训练轨迹、实际指标、日志与历史结果关联起来，支持回看方法效果、失败原因及资源消耗。",items:["训练曲线、推理轨迹与日志","NPU 利用率与显存采样","历史方法效果与失败记录"]},
+ evaluate:{kicker:"VERIFY & INHERIT",title:"用能力验证决定是否继承候选模型。",description:"在现有多轮实验中，以开发集反馈规划候选，通过回归检查决定模型继承，并将最终独立测试与决策反馈分开。",items:["比较候选与已有模型的表现","检查已有能力回归与模型谱系","独立测试不参与后续学习决策"]}
 };
 const tabs=[...document.querySelectorAll("[data-workflow]")];
 function select(tab,focus=false){const d=content[tab.dataset.workflow];tabs.forEach(t=>{const active=t===tab;t.setAttribute("aria-selected",String(active));t.tabIndex=active?0:-1;});document.querySelector("#workflow-panel").setAttribute("aria-labelledby",tab.id);document.querySelector("#workflow-kicker").textContent=d.kicker;document.querySelector("#workflow-title").textContent=d.title;document.querySelector("#workflow-description").textContent=d.description;document.querySelector("#workflow-items").replaceChildren(...d.items.map(text=>{const li=document.createElement("li");li.textContent=text;return li;}));if(focus)tab.focus();}

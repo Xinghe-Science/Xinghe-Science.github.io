@@ -62,3 +62,5 @@ The Agent Harness section describes parameterized ScienceWorld action templates 
 Platform page content is based on the AI4AI project README and workbench, literature, and improvement documentation. No private server address or application credentials are published. The gateway preserves existing model section links by redirecting recognized legacy hashes to `model.html`.
 
 The gateway and platform homepage embed the supplied `xinghe-pre.mp4` demonstration using native HTML5 video controls. The video is self-hosted in `static/videos/`, uses metadata preloading, supports inline/fullscreen playback, and does not autoplay. Its poster is a frame captured from the supplied video.
+
+The platform narrative is organized around context-driven autonomous learning: task, capability, resource and experience contexts; diagnosis, planning, learning organization and verification. The scientific-reasoning scenario and AI-for-AI/AI-for-Science comparison are research framing, distinguished from currently implemented platform capabilities.

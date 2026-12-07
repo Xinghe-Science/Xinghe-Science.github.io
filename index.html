@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Xinghe-X1-4B · An On-Device Scientific Foundation Model</title>
   <meta name="description" content="Xinghe-X1-4B is a 4B-class scientific foundation model for on-device deployment, post-trained entirely on Huawei Ascend accelerators with Reasoning RL and Agentic RL.">
-  <meta name="theme-color" content="#112d32">
+  <meta name="theme-color" content="#0f2134">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Xinghe-X1-4B · An On-Device Scientific Foundation Model">
   <meta property="og:description" content="A scientific foundation model for on-device use. Post-trained entirely on Huawei Ascend, combining Reasoning RL and Agentic RL.">
@@ -19,15 +19,15 @@
   <link rel="canonical" href="https://xinghe-science.github.io/">
   <link rel="icon" type="image/svg+xml" href="static/images/favicon.svg">
   <link rel="stylesheet" href="static/css/vendor/bulma.min.css">
-  <link rel="stylesheet" href="static/css/site.css?v=20261204-r8">
-  <script src="static/js/site.js?v=20261204-r8" defer></script>
+  <link rel="stylesheet" href="static/css/site.css?v=20261207-brand1">
+  <script src="static/js/site.js?v=20261207-brand1" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Xinghe-X1-4B","description":"A 4B-class scientific foundation model for on-device deployment, post-trained entirely on Huawei Ascend using Reasoning RL and Agentic RL.","codeRepository":"https://huggingface.co/USTC-AGI/Xinghe-X1-4B","url":"https://xinghe-science.github.io/","author":{"@type":"Organization","name":"USTC-AGI"}}</script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
     <nav class="site-nav page-width" aria-label="Main navigation">
-      <a class="wordmark" href="#overview" aria-label="Xinghe home"><svg class="brand-star" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 1 22 14 35 18 22 22 18 35 14 22 1 18 14 14Z" fill="currentColor"/><circle cx="18" cy="18" r="4" fill="white"/></svg><span>Xinghe<span class="wordmark-cn" lang="zh">星河</span></span></a>
+      <a class="wordmark" href="#overview" aria-label="Xinghe home"><img class="brand-logo" src="static/images/brand-logo.jpg" alt="科言星河" width="2172" height="724"></a>
       <button class="mobile-menu" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
       <div class="nav-links" id="nav-links">
         <a href="#method">Method</a><a href="#evaluation">Evaluation</a><a href="#in-action">In action</a><a href="#get-started">Get started</a>
@@ -56,22 +56,22 @@
           <svg class="capability-map" viewBox="0 0 470 350" role="img" aria-labelledby="map-title map-description">
             <title id="map-title">Scientific Reasoning and Agentic task results</title>
             <desc id="map-description">Seven-model reported comparison. ScienceWorld / SciKnowEval percentages: DeepSeek 45.63 / 69.05; GPT 56.62 / 77.28; Claude 62.12 / 81.98; Qwen 21.33 / 55.83; Spark 19.90 / 51.60; MiniCPM 3.63 / 25.19; Xinghe 71.80 / 75.31. See source-specific evaluation notes.</desc>
-            <defs><pattern id="map-dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#cfdad6"/></pattern><radialGradient id="map-glow"><stop offset="0" stop-color="#c6efe2" stop-opacity=".65"/><stop offset="1" stop-color="#c6efe2" stop-opacity="0"/></radialGradient></defs>
+            <defs><pattern id="map-dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#ced4db"/></pattern><radialGradient id="map-glow"><stop offset="0" stop-color="#c4daf1" stop-opacity=".65"/><stop offset="1" stop-color="#c4daf1" stop-opacity="0"/></radialGradient></defs>
             <rect x="60" y="24" width="350" height="264" fill="url(#map-dots)"/>
             <circle cx="324" cy="98" r="100" fill="url(#map-glow)"/>
             <g class="plot-grid"><path d="M60 24V288H410M60 222H410M60 156H410M60 90H410M60 24H410M147.5 24V288M235 24V288M322.5 24V288M410 24V288"/></g>
             <g class="plot-labels"><text x="46" y="292">0</text><text x="39" y="226">25</text><text x="39" y="160">50</text><text x="39" y="94">75</text><text x="30" y="28">100</text><text x="56" y="310">0</text><text x="139" y="310">25</text><text x="226" y="310">50</text><text x="314" y="310">75</text><text x="397" y="310">100</text></g>
             <text class="plot-axis" x="235" y="340" text-anchor="middle">Scientific Reasoning · accuracy (%)</text>
             <text class="plot-axis" transform="translate(15 158) rotate(-90)" text-anchor="middle">Scientific Agentic · success (%)</text>
-            <path d="M323.6 98.4V288M60 98.4H323.6" fill="none" stroke="#7ab59e" stroke-dasharray="4 5"/>
-            <circle cx="148.2" cy="278.4" r="5" fill="#a7b3b8"/><text class="peer-dot-label" x="77" y="263">MiniCPM3-4B</text>
-            <circle cx="240.6" cy="235.5" r="5" fill="#778c99"/><path d="M241 241V247" stroke="#a8bbb1" fill="none"/><text class="peer-dot-label" x="250" y="254">Spark-X2.6-4B</text>
-            <circle cx="255.4" cy="231.7" r="5" fill="#778c99"/><path d="M260 228 274 217" stroke="#a8bbb1" fill="none"/><text class="peer-dot-label" x="278" y="218">Qwen3.5-4B</text>
-            <circle cx="301.7" cy="167.5" r="5" fill="#496b87"/><path d="M302 173V181" stroke="#a8bbb1" fill="none"/><text class="peer-dot-label api-dot-label" x="310" y="189">DeepSeek-V4.1-Flash</text>
-            <circle cx="330.5" cy="138.5" r="5" fill="#496b87"/><path d="m334 143 4 8" stroke="#a8bbb1" fill="none"/><text class="peer-dot-label api-dot-label" x="343" y="157">GPT-6.1-Sol</text>
-            <circle cx="346.9" cy="124" r="5" fill="#496b87"/><path d="m351 120 6-7" stroke="#a8bbb1" fill="none"/><text class="peer-dot-label api-dot-label" x="360" y="111">Claude-Opus-5-5</text>
-            <circle class="star-halo" cx="323.6" cy="98.4" r="17" fill="#b7e5d6" fill-opacity=".55"/>
-            <path d="m323.6 85.4 3 10 10 3-10 3-3 10-3-10-10-3 10-3Z" fill="#187451"/>
+            <path d="M323.6 98.4V288M60 98.4H323.6" fill="none" stroke="#7797b8" stroke-dasharray="4 5"/>
+            <circle cx="148.2" cy="278.4" r="5" fill="#a6afb9"/><text class="peer-dot-label" x="77" y="263">MiniCPM3-4B</text>
+            <circle cx="240.6" cy="235.5" r="5" fill="#75889b"/><path d="M241 241V247" stroke="#a7b1bc" fill="none"/><text class="peer-dot-label" x="250" y="254">Spark-X2.6-4B</text>
+            <circle cx="255.4" cy="231.7" r="5" fill="#75889b"/><path d="M260 228 274 217" stroke="#a7b1bc" fill="none"/><text class="peer-dot-label" x="278" y="218">Qwen3.5-4B</text>
+            <circle cx="301.7" cy="167.5" r="5" fill="#46678a"/><path d="M302 173V181" stroke="#a7b1bc" fill="none"/><text class="peer-dot-label api-dot-label" x="310" y="189">DeepSeek-V4.1-Flash</text>
+            <circle cx="330.5" cy="138.5" r="5" fill="#46678a"/><path d="m334 143 4 8" stroke="#a7b1bc" fill="none"/><text class="peer-dot-label api-dot-label" x="343" y="157">GPT-6.1-Sol</text>
+            <circle cx="346.9" cy="124" r="5" fill="#46678a"/><path d="m351 120 6-7" stroke="#a7b1bc" fill="none"/><text class="peer-dot-label api-dot-label" x="360" y="111">Claude-Opus-5-5</text>
+            <circle class="star-halo" cx="323.6" cy="98.4" r="17" fill="#b5cde7" fill-opacity=".55"/>
+            <path d="m323.6 85.4 3 10 10 3-10 3-3 10-3-10-10-3 10-3Z" fill="#134579"/>
             <text class="our-dot-label" x="323.6" y="70" text-anchor="middle">Xinghe-X1-4B</text>
           </svg>
           <figcaption>Seven models across scientific Reasoning and scientific Agentic tasks.<br><a href="#protocol">View datasets and evaluation settings</a></figcaption>
@@ -164,7 +164,7 @@ hf download USTC-AGI/Xinghe-X1-4B \
   url          = {https://huggingface.co/USTC-AGI/Xinghe-X1-4B}
 }</code></pre></div></details></div></section>
   </main>
-  <footer class="site-footer"><div class="page-width footer-inner"><div><a class="wordmark" href="#overview"><svg class="brand-star" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 1 22 14 35 18 22 22 18 35 14 22 1 18 14 14Z" fill="currentColor"/></svg><span>Xinghe<span class="wordmark-cn" lang="zh">星河</span></span></a><p>An On-Device Scientific Foundation Model. Trained on Ascend.</p></div><div class="footer-credit"><p>USTC-AGI · Xinghe-X1-4B</p><p>Adapted from <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener noreferrer">Academic Project Page Template</a>.</p><p>Website: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · Model terms: <a href="https://huggingface.co/USTC-AGI/Xinghe-X1-4B" target="_blank" rel="noopener noreferrer">model repository</a></p></div></div></footer>
+  <footer class="site-footer"><div class="page-width footer-inner"><div><a class="wordmark" href="#overview"><img class="brand-logo" src="static/images/brand-logo.jpg" alt="科言星河" width="2172" height="724"></a><p>An On-Device Scientific Foundation Model. Trained on Ascend.</p></div><div class="footer-credit"><p>USTC-AGI · Xinghe-X1-4B</p><p>Adapted from <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener noreferrer">Academic Project Page Template</a>.</p><p>Website: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · Model terms: <a href="https://huggingface.co/USTC-AGI/Xinghe-X1-4B" target="_blank" rel="noopener noreferrer">model repository</a></p></div></div></footer>
   <p class="sr-only" id="copy-announcement" role="status" aria-live="polite"></p>
 </body>
 </html>

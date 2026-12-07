@@ -43,17 +43,17 @@ z
     <g id="xtick_1">
      <g id="line2d_1"/>
      <g id="text_1">
-      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #61776a" x="48.192" y="234.901188" transform="rotate(-0 48.192 234.901188)">Base</text>
+      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #606c78" x="48.192" y="234.901188" transform="rotate(-0 48.192 234.901188)">Base</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_2"/>
      <g id="text_2">
-      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #61776a" x="240.192" y="234.902125" transform="rotate(-0 240.192 234.902125)">Later checkpoint</text>
+      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #606c78" x="240.192" y="234.902125" transform="rotate(-0 240.192 234.902125)">Later checkpoint</text>
      </g>
     </g>
     <g id="text_3">
-     <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #61776a" x="171.072" y="259.763297" transform="rotate(-0 171.072 259.763297)">Training progression (schematic)</text>
+     <text style="font-size: 10.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #606c78" x="171.072" y="259.763297" transform="rotate(-0 171.072 259.763297)">Training progression (schematic)</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
@@ -61,66 +61,66 @@ z
      <g id="line2d_3">
       <path d="M 44.352 215.784
 L 297.792 215.784
-" clip-path="url(#pa2bb648961)" style="fill: none; stroke: #e4ece6; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#pa2bb648961)" style="fill: none; stroke: #e4e8ec; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_4">
-      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #61776a" x="34.352" y="220.342594" transform="rotate(-0 34.352 220.342594)">0</text>
+      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #606c78" x="34.352" y="220.342594" transform="rotate(-0 34.352 220.342594)">0</text>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_5">
       <path d="M 44.352 179.0208
 L 297.792 179.0208
-" clip-path="url(#pa2bb648961)" style="fill: none; stroke: #e4ece6; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#pa2bb648961)" style="fill: none; stroke: #e4e8ec; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_5">
-      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #61776a" x="34.352" y="183.579862" transform="rotate(-0 34.352 183.579862)">2k</text>
+      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #606c78" x="34.352" y="183.579862" transform="rotate(-0 34.352 183.579862)">2k</text>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_7">
       <path d="M 44.352 142.2576
 L 297.792 142.2576
-" clip-path="url(#pa2bb648961)" style="fill: none; stroke: #e4ece6; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#pa2bb648961)" style="fill: none; stroke: #e4e8ec; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_8"/>
      <g id="text_6">
-      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #61776a" x="34.352" y="146.816663" transform="rotate(-0 34.352 146.816663)">4k</text>
+      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #606c78" x="34.352" y="146.816663" transform="rotate(-0 34.352 146.816663)">4k</text>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_9">
       <path d="M 44.352 105.4944
 L 297.792 105.4944
-" clip-path="url(#pa2bb648961)" style="fill: none; stroke: #e4ece6; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#pa2bb648961)" style="fill: none; stroke: #e4e8ec; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_10"/>
      <g id="text_7">
-      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #61776a" x="34.352" y="110.053463" transform="rotate(-0 34.352 110.053463)">6k</text>
+      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #606c78" x="34.352" y="110.053463" transform="rotate(-0 34.352 110.053463)">6k</text>
      </g>
     </g>
     <g id="ytick_5">
      <g id="line2d_11">
       <path d="M 44.352 68.7312
 L 297.792 68.7312
-" clip-path="url(#pa2bb648961)" style="fill: none; stroke: #e4ece6; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#pa2bb648961)" style="fill: none; stroke: #e4e8ec; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_12"/>
      <g id="text_8">
-      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #61776a" x="34.352" y="73.290263" transform="rotate(-0 34.352 73.290263)">8k</text>
+      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #606c78" x="34.352" y="73.290263" transform="rotate(-0 34.352 73.290263)">8k</text>
      </g>
     </g>
     <g id="ytick_6">
      <g id="line2d_13">
       <path d="M 44.352 31.968
 L 297.792 31.968
-" clip-path="url(#pa2bb648961)" style="fill: none; stroke: #e4ece6; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#pa2bb648961)" style="fill: none; stroke: #e4e8ec; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_14"/>
      <g id="text_9">
-      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #61776a" x="34.352" y="36.527062" transform="rotate(-0 34.352 36.527062)">10k</text>
+      <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: end; fill: #606c78" x="34.352" y="36.527062" transform="rotate(-0 34.352 36.527062)">10k</text>
      </g>
     </g>
    </g>
@@ -151,7 +151,7 @@ L 217.152 66.89304
 L 224.832 67.995936
 L 232.512 65.422512
 L 240.192 65.205589
-" clip-path="url(#pa2bb648961)" style="fill: none; stroke-dasharray: 9.2,6.9; stroke-dashoffset: 0; stroke: #8696a4; stroke-width: 2.3"/>
+" clip-path="url(#pa2bb648961)" style="fill: none; stroke-dasharray: 9.2,6.9; stroke-dashoffset: 0; stroke: #8495a6; stroke-width: 2.3"/>
    </g>
    <g id="line2d_16">
     <path d="M 48.192 163.233856
@@ -180,20 +180,20 @@ L 217.152 159.168672
 L 224.832 156.227616
 L 232.512 158.433408
 L 240.192 157.724173
-" clip-path="url(#pa2bb648961)" style="fill: none; stroke: #1d7852; stroke-width: 2.3; stroke-linecap: round"/>
+" clip-path="url(#pa2bb648961)" style="fill: none; stroke: #18497d; stroke-width: 2.3; stroke-linecap: round"/>
    </g>
    <g id="text_10">
-    <text style="font-weight: 600; font-size: 12.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #8696a4" x="249.192" y="68.45266" transform="rotate(-0 249.192 68.45266)">8,192</text>
+    <text style="font-weight: 600; font-size: 12.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #8495a6" x="249.192" y="68.45266" transform="rotate(-0 249.192 68.45266)">8,192</text>
    </g>
    <g id="text_11">
-    <text style="font-weight: 600; font-size: 12.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #1d7852" x="249.192" y="160.971244" transform="rotate(-0 249.192 160.971244)">3,159</text>
+    <text style="font-weight: 600; font-size: 12.5px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #18497d" x="249.192" y="160.971244" transform="rotate(-0 249.192 160.971244)">3,159</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #61776a" x="44.352" y="15.968" transform="rotate(-0 44.352 15.968)">Mean response tokens</text>
+    <text style="font-size: 12px; font-family: Arial, Helvetica, sans-serif; text-anchor: start; fill: #606c78" x="44.352" y="15.968" transform="rotate(-0 44.352 15.968)">Mean response tokens</text>
    </g>
    <g id="line2d_17">
     <defs>
-     <path id="m0a949076b0" d="M 0 2.5
+     <path id="m503dca7ff4" d="M 0 2.5
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767
 C 2.236584 1.29895 2.5 0.663008 2.5 0
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767
@@ -206,12 +206,12 @@ z
 " style="stroke: #ffffff; stroke-width: 1.5"/>
     </defs>
     <g clip-path="url(#pa2bb648961)">
-     <use xlink:href="#m0a949076b0" x="48.192" y="163.233856" style="fill: #9aafa0; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m503dca7ff4" x="48.192" y="163.233856" style="fill: #99a4b0; stroke: #ffffff; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="line2d_18">
     <defs>
-     <path id="mac9dbd8d30" d="M 0 3.75
+     <path id="m5e961ed907" d="M 0 3.75
 C 0.994512 3.75 1.948425 3.354876 2.65165 2.65165
 C 3.354876 1.948425 3.75 0.994512 3.75 0
 C 3.75 -0.994512 3.354876 -1.948425 2.65165 -2.65165
@@ -224,12 +224,12 @@ z
 " style="stroke: #ffffff; stroke-width: 2"/>
     </defs>
     <g clip-path="url(#pa2bb648961)">
-     <use xlink:href="#mac9dbd8d30" x="240.192" y="65.205589" style="fill: #8696a4; stroke: #ffffff; stroke-width: 2"/>
+     <use xlink:href="#m5e961ed907" x="240.192" y="65.205589" style="fill: #8495a6; stroke: #ffffff; stroke-width: 2"/>
     </g>
    </g>
    <g id="line2d_19">
     <defs>
-     <path id="m7a68ba09aa" d="M 0 3.75
+     <path id="mf910daf291" d="M 0 3.75
 C 0.994512 3.75 1.948425 3.354876 2.65165 2.65165
 C 3.354876 1.948425 3.75 0.994512 3.75 0
 C 3.75 -0.994512 3.354876 -1.948425 2.65165 -2.65165
@@ -242,7 +242,7 @@ z
 " style="stroke: #ffffff; stroke-width: 2"/>
     </defs>
     <g clip-path="url(#pa2bb648961)">
-     <use xlink:href="#m7a68ba09aa" x="240.192" y="157.724173" style="fill: #1d7852; stroke: #ffffff; stroke-width: 2"/>
+     <use xlink:href="#mf910daf291" x="240.192" y="157.724173" style="fill: #18497d; stroke: #ffffff; stroke-width: 2"/>
     </g>
    </g>
   </g>

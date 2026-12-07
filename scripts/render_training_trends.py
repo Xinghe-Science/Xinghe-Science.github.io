@@ -14,7 +14,7 @@ import matplotlib.pyplot as plt
 ROOT = Path(__file__).resolve().parents[1]
 D = json.loads((ROOT / 'data/training-experiments.json').read_text())['efficiency']['profiles']
 OUT = ROOT / 'static/images'
-GREEN, GRAY, GRID, LABEL = '#1d7852', '#8696a4', '#e4ece6', '#61776a'
+GREEN, GRAY, GRID, LABEL = '#18497d', '#8495a6', '#e4e8ec', '#606c78'
 plt.rcParams.update({'font.family': 'DejaVu Sans', 'svg.fonttype': 'none', 'svg.hashsalt': 'xinghe-schematic-v1', 'font.size': 12})
 
 def curve(ax, points, color, dash=False):
@@ -59,7 +59,7 @@ def render(metric, mobile=False):
                      (.60,3.37),(.64,3.18),(.68,3.32),(.72,3.12),(.76,3.28),
                      (.80,3.10),(.84,3.22),(.88,3.08),(.92,3.24),(.96,3.12),(1,cge)]
     curve(ax,grpo,GRAY,True); curve(ax,ours,GREEN)
-    ax.plot(0,start,'o',ms=5,color='#9aafa0',mec='white',mew=1.5,zorder=5)
+    ax.plot(0,start,'o',ms=5,color='#99a4b0',mec='white',mew=1.5,zorder=5)
     for value,color,offset,label in [(baseline,GRAY,15 if accuracy else 0,f'{baseline:.2f}%' if accuracy else f"{D['grpo303']['text_tokens_mean']:,.0f}"),(cge,GREEN,-18 if accuracy else 0,f'{cge:.2f}%' if accuracy else f"{D['eff100']['text_tokens_mean']:,.0f}")]:
         ax.plot(1,value,'o',ms=7.5,color=color,mec='white',mew=2,zorder=5)
         ax.annotate(label,(1,value),xytext=(9,offset),textcoords='offset points',ha='left',va='center',fontsize=12.5,fontweight='semibold',color=color)

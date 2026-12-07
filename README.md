@@ -14,7 +14,10 @@ Open [the local preview](http://127.0.0.1:4173/).
 
 ## Contents
 
-- `index.html`: model introduction, method, results, recorded example, and setup instructions.
+- `index.html`: 科言星河总入口，分别进入模型与平台主页。
+- `model.html`: existing model introduction, method, results, recorded example, and setup instructions.
+- `platform.html`: platform introduction, documented capabilities, and interactive workflow overview.
+- `static/css/portal.css` and `static/js/portal.js`: gateway/platform layout, navigation, and workflow tabs.
 - `static/css/site.css`: responsive Xinghe styling.
 - `static/css/vendor/bulma.min.css`: locally hosted template framework.
 - `static/js/site.js`: benchmark selection, trajectory replay, command tabs, copy buttons, and mobile navigation.
@@ -55,3 +58,5 @@ Training-trend figures are explicitly schematic: curves and their fluctuations a
 The fusion study includes archived multi-teacher OPD controls: base initialization, linear-fusion initialization with the same short update budget, and an independent longer-budget run. Homepage rows show the initialization controls; the technical notes and snapshot include all three. These are full development-set evaluations, distinct from the final headline test protocol.
 
 The Agent Harness section describes parameterized ScienceWorld action templates with separately presented visible objects, Harness-level output validation followed by simulator parsing and executability checks, and active observation with context-bounded action–feedback history. The wiring example is illustrative rather than a recorded successful action.
+
+Platform page content is based on the AI4AI project README and workbench, literature, and improvement documentation. No private server address or application credentials are published. The gateway preserves existing model section links by redirecting recognized legacy hashes to `model.html`.

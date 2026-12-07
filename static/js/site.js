@@ -1,4 +1,6 @@
 "use strict";
+const isChinese = document.documentElement.lang.startsWith("zh");
+const translate = text => window.MODEL_I18N?.[text] ?? text;
 
 // Benchmark values are read from the accessible summary table, so the chart
 // and table share one source of truth even when JavaScript is unavailable.
@@ -29,7 +31,7 @@ const metricContent = {
 document.querySelectorAll(".metric-tab").forEach(button => {
   button.addEventListener("click", () => {
     const metric = button.dataset.metric;
-    const content = metricContent[metric];
+    const content = Object.fromEntries(Object.entries(metricContent[metric]).map(([key,value]) => [key, translate(value)]));
     document.querySelectorAll(".metric-tab").forEach(tab => {
       const selected = tab === button;
       tab.classList.toggle("is-active", selected);
@@ -72,8 +74,8 @@ function showStep(index) {
   denominator.textContent = "/ 100";
   score.append(denominator);
   document.querySelector("#trace-score-bar").style.width = `${trajectory[index].score}%`;
-  document.querySelector("#trace-position").textContent = `Step ${index + 1} of ${trajectory.length}`;
-  document.querySelector("#trace-next").textContent = index === trajectory.length - 1 ? "Replay from start" : "Next action";
+  document.querySelector("#trace-position").textContent = isChinese ? `第 ${index + 1} 步 / 共 ${trajectory.length} 步` : `Step ${index + 1} of ${trajectory.length}`;
+  document.querySelector("#trace-next").textContent = translate(index === trajectory.length - 1 ? "Replay from start" : "Next action");
 }
 document.querySelectorAll(".trace-step").forEach(button => button.addEventListener("click", () => showStep(Number(button.dataset.step))));
 document.querySelector("#trace-next").addEventListener("click", () => showStep((currentStep + 1) % trajectory.length));
@@ -99,7 +101,7 @@ document.querySelectorAll(".code-tab").forEach(button => button.addEventListener
     tab.setAttribute("aria-pressed", String(selected));
   });
   document.querySelector("#setup-code").textContent = commands[button.dataset.code].code;
-  document.querySelector("#code-note").textContent = commands[button.dataset.code].note;
+  document.querySelector("#code-note").textContent = translate(commands[button.dataset.code].note);
 }));
 
 async function copyText(text, button, resetLabel) {
@@ -117,19 +119,19 @@ async function copyText(text, button, resetLabel) {
       field.remove();
       if (!copied) throw new Error("Clipboard is unavailable");
     }
-    button.textContent = "Copied";
-    document.querySelector("#copy-announcement").textContent = "Copied to clipboard.";
+    button.textContent = translate("Copied");
+    document.querySelector("#copy-announcement").textContent = translate("Copied to clipboard.");
   } catch {
-    button.textContent = "Select code";
+    button.textContent = translate("Select code");
     const target = button.id === "copy-citation" ? document.querySelector("#citation-code") : document.querySelector("#setup-code");
     const range = document.createRange();
     range.selectNodeContents(target);
     const selection = window.getSelection();
     selection.removeAllRanges();
     selection.addRange(range);
-    document.querySelector("#copy-announcement").textContent = "Code selected. Use your device’s copy command.";
+    document.querySelector("#copy-announcement").textContent = translate("Code selected. Use your device’s copy command.");
   }
-  window.setTimeout(() => { button.textContent = resetLabel; }, 2000);
+  window.setTimeout(() => { button.textContent = translate(resetLabel); }, 2000);
 }
 document.querySelector("#copy-code").addEventListener("click", event => copyText(document.querySelector("#setup-code").textContent, event.currentTarget, "Copy"));
 document.querySelector("#copy-citation").addEventListener("click", event => copyText(document.querySelector("#citation-code").textContent, event.currentTarget, "Copy BibTeX"));
@@ -139,13 +141,13 @@ const navLinks = document.querySelector("#nav-links");
 function closeMenu() {
   navLinks.classList.remove("is-open");
   menuButton.setAttribute("aria-expanded", "false");
-  menuButton.setAttribute("aria-label", "Open navigation");
+  menuButton.setAttribute("aria-label", translate("Open navigation"));
 }
 menuButton.addEventListener("click", () => {
   const expanded = menuButton.getAttribute("aria-expanded") !== "true";
   navLinks.classList.toggle("is-open", expanded);
   menuButton.setAttribute("aria-expanded", String(expanded));
-  menuButton.setAttribute("aria-label", expanded ? "Close navigation" : "Open navigation");
+  menuButton.setAttribute("aria-label", translate(expanded ? "Close navigation" : "Open navigation"));
 });
 navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
 document.addEventListener("keydown", event => { if (event.key === "Escape") closeMenu(); });
@@ -172,3 +174,6 @@ if ("IntersectionObserver" in window) {
   }, { rootMargin: "-15% 0px -55% 0px" });
   document.querySelectorAll("main > section[id]").forEach(section => observer.observe(section));
 }
+
+// Preserve the current section when switching the model-page language.
+document.querySelectorAll(".language-switch a").forEach(link => link.addEventListener("click", () => { link.href = link.getAttribute("href").split("#")[0] + location.hash; }));

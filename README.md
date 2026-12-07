@@ -66,3 +66,9 @@ The gateway and platform homepage embed the supplied `xinghe-pre.mp4` demonstrat
 The platform narrative is organized around context-driven autonomous learning: task, capability, resource and experience contexts; diagnosis, planning, learning organization and verification. The scientific-reasoning scenario and AI-for-AI/AI-for-Science comparison are research framing, distinguished from currently implemented platform capabilities.
 
 Training-resource specifications are documented on the model homepage and in `data/training-resources.json`: one node, eight Ascend 910 devices on four dual-chip boards, 64 GiB HBM per device (512 GiB aggregate). Capacity and topology are cross-checked against the device inventory and archived training report; no unverified accelerator sub-SKU or theoretical throughput is asserted.
+
+## Model-page languages
+
+`model.html` is the English source page; `model-zh.html` is its static Chinese counterpart. Both expose a persistent language switch that preserves the current section. Chinese gateway/platform links default to the Chinese model page.
+
+Update `data/model-zh.json` and run `python scripts/build_model_zh.py` after editing the English page. The generator retains shared model metrics, mathematical notation and commands, produces localized plot assets, and builds the Chinese interaction dictionary. Archived simulator observations stay in their original English; detailed technical notes are linked as English documentation.

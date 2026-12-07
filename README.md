@@ -60,3 +60,5 @@ The fusion study includes archived multi-teacher OPD controls: base initializati
 The Agent Harness section describes parameterized ScienceWorld action templates with separately presented visible objects, Harness-level output validation followed by simulator parsing and executability checks, and active observation with context-bounded action–feedback history. The wiring example is illustrative rather than a recorded successful action.
 
 Platform page content is based on the AI4AI project README and workbench, literature, and improvement documentation. No private server address or application credentials are published. The gateway preserves existing model section links by redirecting recognized legacy hashes to `model.html`.
+
+The gateway and platform homepage embed the supplied `xinghe-pre.mp4` demonstration using native HTML5 video controls. The video is self-hosted in `static/videos/`, uses metadata preloading, supports inline/fullscreen playback, and does not autoplay. Its poster is a frame captured from the supplied video.

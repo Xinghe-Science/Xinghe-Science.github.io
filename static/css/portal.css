@@ -5,3 +5,5 @@
 .orbit-diagram{overflow:hidden}
 
 .destination-card>p:not(.destination-subtitle),.capability-cards p,.workflow-panel>div>p:last-child{font-size:16px}.platform-connection>div>p:last-child{font-size:15px}
+
+.platform-demo{padding-block:45px 40px;scroll-margin-top:110px}.demo-video-frame{border:1px solid #cfdfed;border-radius:12px;overflow:hidden;background:#f5f9fd;box-shadow:0 15px 45px #073b7008}.demo-video-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#071426}.demo-video-frame figcaption{padding:15px 21px;font-size:13px;color:#698195;line-height:1.8}@media(max-width:640px){.platform-demo{padding-block:30px}.demo-video-frame{border-radius:8px}.demo-video-frame figcaption{padding:12px 15px;font-size:12px}}

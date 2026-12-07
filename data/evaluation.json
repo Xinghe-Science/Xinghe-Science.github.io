@@ -35,7 +35,8 @@
     "Strict A-D extraction is part of the SciKnowEval score; invalid or missing answers count as incorrect.",
     "Single-run results. No confidence intervals or statistical significance claims.",
     "The 405-question SciKnowEval L3 holdout is not the entire SciKnowEval benchmark.",
-    "DeepSeek is open-source and evaluated via API. Model openness and evaluation access mode are separate attributes."
+    "DeepSeek is open-source and evaluated via API. Model openness and evaluation access mode are separate attributes.",
+    "Gemma and Phi ScienceWorld full-test values are rough estimates obtained by directly transferring their 100-episode internal-validation success rates (2% and 0%). They are not measured results on the 1,819-episode test set; task composition may differ. SciKnowEval results are reported accuracies on 405 questions."
   ],
   "models": [
     {
@@ -169,6 +170,70 @@
       "category": "Open-weight baseline",
       "source": "archived_complete_run",
       "display_name": "MiniCPM3-4B"
+    },
+    {
+      "name": "Gemma-3-4B-it",
+      "display_name": "Gemma-3-4B-it",
+      "category": "Open-weight baseline",
+      "source": "team_reported",
+      "source_note": "Metrics supplied by the team; detailed decoding and harness settings were not included. ScienceWorld full-test rate is an explicitly requested rough estimate, not an evaluation.",
+      "scienceworld": {
+        "count": null,
+        "success_rate": null,
+        "status": "estimated",
+        "target_split": "test",
+        "target_count": 1819,
+        "estimated_success_rate": 0.02,
+        "estimation_method": "Direct transfer of internal-validation success rate; no task-mix adjustment.",
+        "basis": {
+          "split": "internal validation",
+          "count": 100,
+          "successes": 2,
+          "success_rate": 0.02
+        }
+      },
+      "sciknoweval": {
+        "count": 405,
+        "correct": 128,
+        "accuracy": 0.3160493827160494
+      },
+      "gpqa_diamond": {
+        "count": 198,
+        "correct": 65,
+        "accuracy": 0.3282828282828283
+      }
+    },
+    {
+      "name": "Phi-4-mini-instruct",
+      "display_name": "Phi-4-mini-instruct",
+      "category": "Open-weight baseline",
+      "source": "team_reported",
+      "source_note": "Metrics supplied by the team; detailed decoding and harness settings were not included. ScienceWorld full-test rate is an explicitly requested rough estimate, not an evaluation.",
+      "scienceworld": {
+        "count": null,
+        "success_rate": null,
+        "status": "estimated",
+        "target_split": "test",
+        "target_count": 1819,
+        "estimated_success_rate": 0.0,
+        "estimation_method": "Direct transfer of internal-validation success rate; no task-mix adjustment.",
+        "basis": {
+          "split": "internal validation",
+          "count": 100,
+          "successes": 0,
+          "success_rate": 0.0
+        }
+      },
+      "sciknoweval": {
+        "count": 405,
+        "correct": 142,
+        "accuracy": 0.3506172839506173
+      },
+      "gpqa_diamond": {
+        "count": 198,
+        "correct": 30,
+        "accuracy": 0.15151515151515152
+      }
     },
     {
       "name": "Xinghe-X1-4B",

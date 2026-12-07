@@ -72,3 +72,5 @@ Training-resource specifications are documented on the model homepage and in `da
 `model.html` is the English source page; `model-zh.html` is its static Chinese counterpart. Both expose a persistent language switch that preserves the current section. Chinese gateway/platform links default to the Chinese model page.
 
 Update `data/model-zh.json` and run `python scripts/build_model_zh.py` after editing the English page. The generator retains shared model metrics, mathematical notation and commands, produces localized plot assets, and builds the Chinese interaction dictionary. Archived simulator observations stay in their original English; detailed technical notes are linked as English documentation.
+
+The model comparison now includes Gemma-3-4B-it and Phi-4-mini-instruct. Their SciKnowEval results are team-reported 405-question evaluations; their World full-test values are explicitly marked rough projections from 100 internal-validation episodes, never stored as measured full-test success rates. Reported GPQA-Diamond results are provided in a separate disclosure. The hero scatter excludes estimated World results.

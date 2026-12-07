@@ -234,5 +234,15 @@
   "Close navigation": "关闭导航",
   "Copy setup command": "复制命令",
   "Serving requires compatible accelerator hardware and a Qwen3.5-capable vLLM installation. Hardware setup is runtime-specific.": "部署需要兼容的加速硬件与支持 Qwen3.5 的 vLLM，硬件配置取决于实际运行环境。",
-  "Start the local server with the Serve command first. This example sends a text-only request with thinking disabled.": "请先使用“部署”命令启动本地服务。该示例发送纯文本请求，并关闭 thinking 模式。"
+  "Start the local server with the Serve command first. This example sends a text-only request with thinking disabled.": "请先使用“部署”命令启动本地服务。该示例发送纯文本请求，并关闭 thinking 模式。",
+  "A nine-model comparison spanning API-evaluated models and locally evaluated open-weight baselines. Gemma and Phi ScienceWorld values are explicitly marked rough projections; their SciKnowEval values are reported evaluation results.": "对比九个通过 API 或本地运行评测的模型。Gemma 与 Phi 的 ScienceWorld 数据为明确标注的粗略估算，SciKnowEval 数据为已报告的评测结果。",
+  "Nine-model comparison · estimates explicitly marked": "九模型对比 · 估算值已明确标注",
+  "Seven-model scatter plot · estimated ScienceWorld results excluded.": "散点图展示七个模型，不含 ScienceWorld 估算结果",
+  "Full test & marked projections · see source notes": "全量 test 与标注的估算值 · 详见说明",
+  "Estimated": "估算",
+  "Gemma and Phi ScienceWorld full-test values are rough estimates obtained by directly transferring their 100-episode internal-validation success rates (2% and 0%). They are not measured results on the 1,819-episode test set; task composition may differ. SciKnowEval results are reported accuracies on 405 questions.": "Gemma 与 Phi 的 ScienceWorld 全量 test 数值由 100 条内部验证的成功率（2% 和 0%）直接迁移，属于粗略估算，不是 1,819 条全量 test 的实测结果；两套任务的组成可能不同。SciKnowEval 为 405 题上的已报告准确率。",
+  "Additional reported GPQA-Diamond results": "补充 GPQA-Diamond 评测结果",
+  "GPQA-Diamond · 198 questions": "GPQA-Diamond · 198 题",
+  "Model": "模型",
+  "Accuracy": "准确率"
 }

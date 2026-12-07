@@ -15,7 +15,7 @@ function markHighestScore(metric) {
 markHighestScore("world");
 const metricContent = {
   world: {
-    measure: "Task success rate (%)", split: "1,819 test episodes · see source notes",
+    measure: "Task success rate (%)", split: "Full test & marked projections · see source notes",
     heading: "Turning instructions<br>into completed tasks.",
     description: "ScienceWorld measures goal-directed interaction in a text-based science environment. Success requires an environment score of 100.",
     value: "1,306", valueLabel: "successful Xinghe episodes", count: "30", countLabel: "ScienceWorld task types"
@@ -39,7 +39,7 @@ document.querySelectorAll(".metric-tab").forEach(button => {
     });
     chart.querySelectorAll(".bar-row").forEach((bar, index) => {
       const value = Number(resultRows[index].dataset[metric]);
-      bar.querySelector(".bar-heading strong").textContent = `${value.toFixed(2)}%`;
+      bar.querySelector(".bar-heading strong").textContent = `${metric === "world" && resultRows[index].dataset.worldEstimated === "true" ? "≈" : ""}${value.toFixed(2)}%${metric === "world" && resultRows[index].dataset.worldEstimated === "true" ? (isChinese ? " · 估算" : " · est.") : ""}`;
       bar.querySelector(".bar-fill").style.setProperty("--value", `${value}%`);
     });
     markHighestScore(metric);

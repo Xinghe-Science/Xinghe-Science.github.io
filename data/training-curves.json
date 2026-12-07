@@ -1,0 +1,1018 @@
+{
+  "description": "Measured training and development-monitor curves, extracted from archived console logs. Not final test results.",
+  "reasoning": {
+    "phase": "200-update CGE-GRPO continuation from a correctness-trained checkpoint; x is continuation updates, not lifetime steps.",
+    "monitor": "SciKnowEval fixed 32-question development monitor, 16 samples per question. Reward includes correctness and format; it is not answer accuracy.",
+    "validation": [
+      {
+        "step": 0,
+        "reward": 0.5982421877997695
+      },
+      {
+        "step": 10,
+        "reward": 0.585351562811411
+      },
+      {
+        "step": 20,
+        "reward": 0.6618164065075689
+      },
+      {
+        "step": 30,
+        "reward": 0.6677734377590241
+      },
+      {
+        "step": 40,
+        "reward": 0.6159179690221208
+      },
+      {
+        "step": 50,
+        "reward": 0.5854492190337623
+      },
+      {
+        "step": 60,
+        "reward": 0.6230468752619345
+      },
+      {
+        "step": 70,
+        "reward": 0.6278320315250312
+      },
+      {
+        "step": 80,
+        "reward": 0.6325195315366727
+      },
+      {
+        "step": 90,
+        "reward": 0.6731445315017481
+      },
+      {
+        "step": 100,
+        "reward": 0.6673828127532033
+      },
+      {
+        "step": 110,
+        "reward": 0.6368164065133897
+      },
+      {
+        "step": 120,
+        "reward": 0.6654296877532033
+      },
+      {
+        "step": 130,
+        "reward": 0.6358398440279416
+      },
+      {
+        "step": 140,
+        "reward": 0.637500000273576
+      },
+      {
+        "step": 150,
+        "reward": 0.6338867190279416
+      },
+      {
+        "step": 160,
+        "reward": 0.6892578127299203
+      },
+      {
+        "step": 170,
+        "reward": 0.6206054690337623
+      },
+      {
+        "step": 180,
+        "reward": 0.6076171877721208
+      },
+      {
+        "step": 190,
+        "reward": 0.6116210940163
+      },
+      {
+        "step": 200,
+        "reward": 0.625195312735741
+      }
+    ],
+    "training": [
+      {
+        "step": 1,
+        "response_tokens": 3000.734375
+      },
+      {
+        "step": 2,
+        "response_tokens": 3404.8046875
+      },
+      {
+        "step": 3,
+        "response_tokens": 3433.86328125
+      },
+      {
+        "step": 4,
+        "response_tokens": 2153.296875
+      },
+      {
+        "step": 5,
+        "response_tokens": 3171.640625
+      },
+      {
+        "step": 6,
+        "response_tokens": 2788.39453125
+      },
+      {
+        "step": 7,
+        "response_tokens": 3116.87109375
+      },
+      {
+        "step": 8,
+        "response_tokens": 3103.8671875
+      },
+      {
+        "step": 9,
+        "response_tokens": 2712.91015625
+      },
+      {
+        "step": 10,
+        "response_tokens": 2529.27734375
+      },
+      {
+        "step": 11,
+        "response_tokens": 1932.33203125
+      },
+      {
+        "step": 12,
+        "response_tokens": 2463.21875
+      },
+      {
+        "step": 13,
+        "response_tokens": 2113.19921875
+      },
+      {
+        "step": 14,
+        "response_tokens": 2347.921875
+      },
+      {
+        "step": 15,
+        "response_tokens": 2323.375
+      },
+      {
+        "step": 16,
+        "response_tokens": 2673.1640625
+      },
+      {
+        "step": 17,
+        "response_tokens": 2686.34765625
+      },
+      {
+        "step": 18,
+        "response_tokens": 2256.19140625
+      },
+      {
+        "step": 19,
+        "response_tokens": 2704.26953125
+      },
+      {
+        "step": 20,
+        "response_tokens": 3383.91015625
+      },
+      {
+        "step": 21,
+        "response_tokens": 2545.51171875
+      },
+      {
+        "step": 22,
+        "response_tokens": 3110.76953125
+      },
+      {
+        "step": 23,
+        "response_tokens": 3210.765625
+      },
+      {
+        "step": 24,
+        "response_tokens": 3013.7890625
+      },
+      {
+        "step": 25,
+        "response_tokens": 3511.51953125
+      },
+      {
+        "step": 26,
+        "response_tokens": 2974.7421875
+      },
+      {
+        "step": 27,
+        "response_tokens": 3462.96484375
+      },
+      {
+        "step": 28,
+        "response_tokens": 2971.8359375
+      },
+      {
+        "step": 29,
+        "response_tokens": 2733.25390625
+      },
+      {
+        "step": 30,
+        "response_tokens": 3183.47265625
+      },
+      {
+        "step": 31,
+        "response_tokens": 2906.6953125
+      },
+      {
+        "step": 32,
+        "response_tokens": 2517.60546875
+      },
+      {
+        "step": 33,
+        "response_tokens": 3219.70703125
+      },
+      {
+        "step": 34,
+        "response_tokens": 2923.69921875
+      },
+      {
+        "step": 35,
+        "response_tokens": 2652.29296875
+      },
+      {
+        "step": 36,
+        "response_tokens": 3007.40625
+      },
+      {
+        "step": 37,
+        "response_tokens": 3278.70703125
+      },
+      {
+        "step": 38,
+        "response_tokens": 2741.765625
+      },
+      {
+        "step": 39,
+        "response_tokens": 3564.734375
+      },
+      {
+        "step": 40,
+        "response_tokens": 2962.40234375
+      },
+      {
+        "step": 41,
+        "response_tokens": 3380.14453125
+      },
+      {
+        "step": 42,
+        "response_tokens": 2434.59375
+      },
+      {
+        "step": 43,
+        "response_tokens": 2897.23046875
+      },
+      {
+        "step": 44,
+        "response_tokens": 3149.578125
+      },
+      {
+        "step": 45,
+        "response_tokens": 2690.83203125
+      },
+      {
+        "step": 46,
+        "response_tokens": 3297.1640625
+      },
+      {
+        "step": 47,
+        "response_tokens": 3227.484375
+      },
+      {
+        "step": 48,
+        "response_tokens": 2481.16796875
+      },
+      {
+        "step": 49,
+        "response_tokens": 2601.37890625
+      },
+      {
+        "step": 50,
+        "response_tokens": 2719.28515625
+      },
+      {
+        "step": 51,
+        "response_tokens": 2800.80859375
+      },
+      {
+        "step": 52,
+        "response_tokens": 3283.16015625
+      },
+      {
+        "step": 53,
+        "response_tokens": 3341.14453125
+      },
+      {
+        "step": 54,
+        "response_tokens": 3432.04296875
+      },
+      {
+        "step": 55,
+        "response_tokens": 3374.515625
+      },
+      {
+        "step": 56,
+        "response_tokens": 2442.8515625
+      },
+      {
+        "step": 57,
+        "response_tokens": 1946.140625
+      },
+      {
+        "step": 58,
+        "response_tokens": 2222.44140625
+      },
+      {
+        "step": 59,
+        "response_tokens": 2760.671875
+      },
+      {
+        "step": 60,
+        "response_tokens": 2929.92578125
+      },
+      {
+        "step": 61,
+        "response_tokens": 2306.9921875
+      },
+      {
+        "step": 62,
+        "response_tokens": 1791.30859375
+      },
+      {
+        "step": 63,
+        "response_tokens": 3122.94140625
+      },
+      {
+        "step": 64,
+        "response_tokens": 2069.10546875
+      },
+      {
+        "step": 65,
+        "response_tokens": 2595.5546875
+      },
+      {
+        "step": 66,
+        "response_tokens": 3390.546875
+      },
+      {
+        "step": 67,
+        "response_tokens": 2538.015625
+      },
+      {
+        "step": 68,
+        "response_tokens": 3049.8046875
+      },
+      {
+        "step": 69,
+        "response_tokens": 2753.1875
+      },
+      {
+        "step": 70,
+        "response_tokens": 2738.5625
+      },
+      {
+        "step": 71,
+        "response_tokens": 2958.03125
+      },
+      {
+        "step": 72,
+        "response_tokens": 2918.140625
+      },
+      {
+        "step": 73,
+        "response_tokens": 2815.36328125
+      },
+      {
+        "step": 74,
+        "response_tokens": 2355.9609375
+      },
+      {
+        "step": 75,
+        "response_tokens": 3188.75
+      },
+      {
+        "step": 76,
+        "response_tokens": 2845.48046875
+      },
+      {
+        "step": 77,
+        "response_tokens": 3116.4296875
+      },
+      {
+        "step": 78,
+        "response_tokens": 3290.4765625
+      },
+      {
+        "step": 79,
+        "response_tokens": 2420.8046875
+      },
+      {
+        "step": 80,
+        "response_tokens": 3173.52734375
+      },
+      {
+        "step": 81,
+        "response_tokens": 2803.3203125
+      },
+      {
+        "step": 82,
+        "response_tokens": 2845.60546875
+      },
+      {
+        "step": 83,
+        "response_tokens": 2277.23828125
+      },
+      {
+        "step": 84,
+        "response_tokens": 2583.69140625
+      },
+      {
+        "step": 85,
+        "response_tokens": 2995.8203125
+      },
+      {
+        "step": 86,
+        "response_tokens": 3117.85546875
+      },
+      {
+        "step": 87,
+        "response_tokens": 4010.7734375
+      },
+      {
+        "step": 88,
+        "response_tokens": 3687.515625
+      },
+      {
+        "step": 89,
+        "response_tokens": 3274.0703125
+      },
+      {
+        "step": 90,
+        "response_tokens": 3247.234375
+      },
+      {
+        "step": 91,
+        "response_tokens": 3238.40234375
+      },
+      {
+        "step": 92,
+        "response_tokens": 3056.69921875
+      },
+      {
+        "step": 93,
+        "response_tokens": 3596.52734375
+      },
+      {
+        "step": 94,
+        "response_tokens": 3266.484375
+      },
+      {
+        "step": 95,
+        "response_tokens": 3003.375
+      },
+      {
+        "step": 96,
+        "response_tokens": 2545.75390625
+      },
+      {
+        "step": 97,
+        "response_tokens": 2906.5390625
+      },
+      {
+        "step": 98,
+        "response_tokens": 3792.515625
+      },
+      {
+        "step": 99,
+        "response_tokens": 2769.29296875
+      },
+      {
+        "step": 100,
+        "response_tokens": 2765.35546875
+      },
+      {
+        "step": 101,
+        "response_tokens": 2927.796875
+      },
+      {
+        "step": 102,
+        "response_tokens": 2794.4453125
+      },
+      {
+        "step": 103,
+        "response_tokens": 3066.77734375
+      },
+      {
+        "step": 104,
+        "response_tokens": 3105.7451171875
+      },
+      {
+        "step": 105,
+        "response_tokens": 3071.537353515625
+      },
+      {
+        "step": 106,
+        "response_tokens": 3580.61328125
+      },
+      {
+        "step": 107,
+        "response_tokens": 3495.00390625
+      },
+      {
+        "step": 108,
+        "response_tokens": 3223.17578125
+      },
+      {
+        "step": 109,
+        "response_tokens": 4241.578125
+      },
+      {
+        "step": 110,
+        "response_tokens": 3812.4765625
+      },
+      {
+        "step": 111,
+        "response_tokens": 3558.5546875
+      },
+      {
+        "step": 112,
+        "response_tokens": 4540.546875
+      },
+      {
+        "step": 113,
+        "response_tokens": 3349.24609375
+      },
+      {
+        "step": 114,
+        "response_tokens": 3305.32421875
+      },
+      {
+        "step": 115,
+        "response_tokens": 3111.09765625
+      },
+      {
+        "step": 116,
+        "response_tokens": 3395.9375
+      },
+      {
+        "step": 117,
+        "response_tokens": 2832.11328125
+      },
+      {
+        "step": 118,
+        "response_tokens": 2795.9453125
+      },
+      {
+        "step": 119,
+        "response_tokens": 2931.9453125
+      },
+      {
+        "step": 120,
+        "response_tokens": 2916.83203125
+      },
+      {
+        "step": 121,
+        "response_tokens": 3511.34375
+      },
+      {
+        "step": 122,
+        "response_tokens": 3209.859375
+      },
+      {
+        "step": 123,
+        "response_tokens": 2924.58984375
+      },
+      {
+        "step": 124,
+        "response_tokens": 2739.09375
+      },
+      {
+        "step": 125,
+        "response_tokens": 2854.27734375
+      },
+      {
+        "step": 126,
+        "response_tokens": 2750.04296875
+      },
+      {
+        "step": 127,
+        "response_tokens": 3054.39453125
+      },
+      {
+        "step": 128,
+        "response_tokens": 2208.90234375
+      },
+      {
+        "step": 129,
+        "response_tokens": 3074.06640625
+      },
+      {
+        "step": 130,
+        "response_tokens": 2405.4375
+      },
+      {
+        "step": 131,
+        "response_tokens": 2114.7109375
+      },
+      {
+        "step": 132,
+        "response_tokens": 2143.9921875
+      },
+      {
+        "step": 133,
+        "response_tokens": 2691.84765625
+      },
+      {
+        "step": 134,
+        "response_tokens": 2178.8046875
+      },
+      {
+        "step": 135,
+        "response_tokens": 2721.3125
+      },
+      {
+        "step": 136,
+        "response_tokens": 2182.8046875
+      },
+      {
+        "step": 137,
+        "response_tokens": 2703.3203125
+      },
+      {
+        "step": 138,
+        "response_tokens": 2437.4453125
+      },
+      {
+        "step": 139,
+        "response_tokens": 2454.22265625
+      },
+      {
+        "step": 140,
+        "response_tokens": 3193.26171875
+      },
+      {
+        "step": 141,
+        "response_tokens": 2451.43359375
+      },
+      {
+        "step": 142,
+        "response_tokens": 2353.14453125
+      },
+      {
+        "step": 143,
+        "response_tokens": 1938.03515625
+      },
+      {
+        "step": 144,
+        "response_tokens": 1951.9921875
+      },
+      {
+        "step": 145,
+        "response_tokens": 2070.2578125
+      },
+      {
+        "step": 146,
+        "response_tokens": 2968.2890625
+      },
+      {
+        "step": 147,
+        "response_tokens": 2732.5234375
+      },
+      {
+        "step": 148,
+        "response_tokens": 1590.87109375
+      },
+      {
+        "step": 149,
+        "response_tokens": 2148.9375
+      },
+      {
+        "step": 150,
+        "response_tokens": 2439.94921875
+      },
+      {
+        "step": 151,
+        "response_tokens": 2527.9296875
+      },
+      {
+        "step": 152,
+        "response_tokens": 2307.0
+      },
+      {
+        "step": 153,
+        "response_tokens": 2010.625
+      },
+      {
+        "step": 154,
+        "response_tokens": 1868.359375
+      },
+      {
+        "step": 155,
+        "response_tokens": 2582.09375
+      },
+      {
+        "step": 156,
+        "response_tokens": 2607.3515625
+      },
+      {
+        "step": 157,
+        "response_tokens": 2199.6875
+      },
+      {
+        "step": 158,
+        "response_tokens": 2575.77734375
+      },
+      {
+        "step": 159,
+        "response_tokens": 2436.15234375
+      },
+      {
+        "step": 160,
+        "response_tokens": 2128.609375
+      },
+      {
+        "step": 161,
+        "response_tokens": 2633.828125
+      },
+      {
+        "step": 162,
+        "response_tokens": 3221.5703125
+      },
+      {
+        "step": 163,
+        "response_tokens": 2867.3828125
+      },
+      {
+        "step": 164,
+        "response_tokens": 2618.38671875
+      },
+      {
+        "step": 165,
+        "response_tokens": 2663.9765625
+      },
+      {
+        "step": 166,
+        "response_tokens": 2672.3203125
+      },
+      {
+        "step": 167,
+        "response_tokens": 2936.20703125
+      },
+      {
+        "step": 168,
+        "response_tokens": 3060.59375
+      },
+      {
+        "step": 169,
+        "response_tokens": 2492.37109375
+      },
+      {
+        "step": 170,
+        "response_tokens": 3249.6484375
+      },
+      {
+        "step": 171,
+        "response_tokens": 3228.66015625
+      },
+      {
+        "step": 172,
+        "response_tokens": 3245.078125
+      },
+      {
+        "step": 173,
+        "response_tokens": 2887.96484375
+      },
+      {
+        "step": 174,
+        "response_tokens": 2900.4140625
+      },
+      {
+        "step": 175,
+        "response_tokens": 3486.15234375
+      },
+      {
+        "step": 176,
+        "response_tokens": 3075.75390625
+      },
+      {
+        "step": 177,
+        "response_tokens": 2864.2109375
+      },
+      {
+        "step": 178,
+        "response_tokens": 2942.7421875
+      },
+      {
+        "step": 179,
+        "response_tokens": 2909.56640625
+      },
+      {
+        "step": 180,
+        "response_tokens": 2936.83203125
+      },
+      {
+        "step": 181,
+        "response_tokens": 2946.4140625
+      },
+      {
+        "step": 182,
+        "response_tokens": 2721.3984375
+      },
+      {
+        "step": 183,
+        "response_tokens": 3260.01953125
+      },
+      {
+        "step": 184,
+        "response_tokens": 2717.9296875
+      },
+      {
+        "step": 185,
+        "response_tokens": 3065.80859375
+      },
+      {
+        "step": 186,
+        "response_tokens": 3461.15625
+      },
+      {
+        "step": 187,
+        "response_tokens": 3373.4921875
+      },
+      {
+        "step": 188,
+        "response_tokens": 2811.8125
+      },
+      {
+        "step": 189,
+        "response_tokens": 2480.04296875
+      },
+      {
+        "step": 190,
+        "response_tokens": 2980.8125
+      },
+      {
+        "step": 191,
+        "response_tokens": 2979.91796875
+      },
+      {
+        "step": 192,
+        "response_tokens": 3199.71484375
+      },
+      {
+        "step": 193,
+        "response_tokens": 3329.45703125
+      },
+      {
+        "step": 194,
+        "response_tokens": 2890.6328125
+      },
+      {
+        "step": 195,
+        "response_tokens": 3224.3515625
+      },
+      {
+        "step": 196,
+        "response_tokens": 3259.765625
+      },
+      {
+        "step": 197,
+        "response_tokens": 3061.8671875
+      },
+      {
+        "step": 198,
+        "response_tokens": 3184.44921875
+      },
+      {
+        "step": 199,
+        "response_tokens": 3309.19921875
+      },
+      {
+        "step": 200,
+        "response_tokens": 3103.3828125
+      }
+    ],
+    "metric_keys": {
+      "validation_reward": "val-aux/sciknoweval/choice/reward/mean@16",
+      "training_response_tokens": "response_length/mean"
+    }
+  },
+  "agentic": {
+    "phase": "ScienceWorld SFT-initialized RL, cumulative steps. Resume from complete step-100 state; discard original unsaved steps 101–107.",
+    "monitor": "ScienceWorld fixed 89-task development monitor, greedy one episode per task; easy environment configuration. Not full test.",
+    "validation": [
+      {
+        "step": 0,
+        "success_rate": 0.0898876404494382,
+        "environment_score": 22.258426966292134
+      },
+      {
+        "step": 25,
+        "success_rate": 0.14606741573033707,
+        "environment_score": 33.70786516853933
+      },
+      {
+        "step": 50,
+        "success_rate": 0.21348314606741572,
+        "environment_score": 39.58426966292135
+      },
+      {
+        "step": 75,
+        "success_rate": 0.25842696629213485,
+        "environment_score": 38.07865168539326
+      },
+      {
+        "step": 100,
+        "success_rate": 0.2696629213483146,
+        "environment_score": 41.31460674157304
+      },
+      {
+        "step": 125,
+        "success_rate": 0.3258426966292135,
+        "environment_score": 45.07865168539326
+      },
+      {
+        "step": 150,
+        "success_rate": 0.3595505617977528,
+        "environment_score": 47.348314606741575
+      },
+      {
+        "step": 175,
+        "success_rate": 0.5280898876404494,
+        "environment_score": 56.13483146067416
+      },
+      {
+        "step": 200,
+        "success_rate": 0.5280898876404494,
+        "environment_score": 52.59550561797753
+      },
+      {
+        "step": 225,
+        "success_rate": 0.5393258426966292,
+        "environment_score": 51.80898876404494
+      },
+      {
+        "step": 250,
+        "success_rate": 0.5730337078651685,
+        "environment_score": 60.26966292134831
+      },
+      {
+        "step": 275,
+        "success_rate": 0.550561797752809,
+        "environment_score": 57.39325842696629
+      },
+      {
+        "step": 300,
+        "success_rate": 0.6179775280898876,
+        "environment_score": 62.06741573033708
+      },
+      {
+        "step": 325,
+        "success_rate": 0.6179775280898876,
+        "environment_score": 67.51685393258427
+      },
+      {
+        "step": 350,
+        "success_rate": 0.5842696629213483,
+        "environment_score": 60.831460674157306
+      },
+      {
+        "step": 375,
+        "success_rate": 0.5842696629213483,
+        "environment_score": 66.84269662921348
+      },
+      {
+        "step": 400,
+        "success_rate": 0.5730337078651685,
+        "environment_score": 65.30337078651685
+      },
+      {
+        "step": 425,
+        "success_rate": 0.6404494382022472,
+        "environment_score": 66.34831460674157
+      },
+      {
+        "step": 449,
+        "success_rate": 0.5730337078651685,
+        "environment_score": 59.842696629213485
+      }
+    ],
+    "metric_keys": {
+      "success_rate": "val-aux/scienceworld/interactive/scienceworld_success/mean@1",
+      "environment_score": "val-aux/scienceworld/interactive/scienceworld_score/mean@1"
+    }
+  },
+  "sources": [
+    {
+      "file": "sciknoweval-grpo-efficiency-ramp-200-from101-20261005.log",
+      "sha256": "0c76b4626c5087142b554746747de6d77fbdd04bc71c1f6f0adc8f3bc617af49"
+    },
+    {
+      "file": "scienceworld-easy-full-grpo-20261013.log",
+      "sha256": "5d694c2711fd26c3f94700db43fe1a6b97157201aec315c8fb9e30dd55a4f273"
+    },
+    {
+      "file": "scienceworld-easy-full-grpo-20261013-resume100-20261014.log",
+      "sha256": "3af255ceade2905b5a17f1595e5c0903d3b4a53677ff5f8c952ee037d469d69c"
+    }
+  ]
+}

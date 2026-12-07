@@ -164,7 +164,6 @@
   "Joint RL Model": "联合 RL 模型",
   "Conflict-Aware Expert Fusion": "冲突感知的专家融合",
   "Linear Expert Fusion averages the Reasoning and Agentic experts. Conflict-Aware Expert Fusion resolves conflicts between their parameter updates. Multi-Teacher OPD distills the two frozen experts on student-generated trajectories, with either the base or linear-fusion model as initialization. The two OPD rows use the same update budget. The Joint RL Model is trained on mixed tasks; Xinghe-X1-4B integrates it with the conflict-aware expert fusion model.": "线性专家融合对两位专家进行等权平均；冲突感知的专家融合处理参数更新中的冲突。多教师 OPD 使用冻结专家对学生生成的轨迹进行蒸馏，分别从基座或线性融合模型初始化，两组更新预算相同。联合 RL 模型使用混合任务训练；最终星河模型再将其与冲突感知的专家融合模型整合。",
-  "These development results use different splits and sampling from the headline comparison. OPD with fusion initialization achieves higher ScienceWorld success than the final model (78.51% vs 77.78%); Xinghe achieves higher SciKnowEval accuracy (73.21% vs 70.06%). Final fusion improves both listed rates over the first specialist merge, while ScienceWorld raw mean score decreases from 66.11 to 62.29.": "开发集划分与采样方式不同于上方最终评测。融合初始化 OPD 的 ScienceWorld 成功率高于最终模型（78.51% 对 77.78%），而星河的 SciKnowEval 准确率更高（73.21% 对 70.06%）。最终融合的两项比率均高于第一阶段专家融合，但 ScienceWorld 原始平均分由 66.11 降至 62.29。",
   "See all fusion experiments & implementation details →": "查看完整融合实验与实现细节（英文）",
   "A CLOSER LOOK": "轨迹示例",
   "From a task": "从任务",
@@ -250,5 +249,6 @@
   "Nine models across scientific Reasoning and scientific Agentic tasks.": "九个模型在科学 Reasoning 与科学 Agentic 任务上的对比",
   "Full test · see source-specific settings": "全量 test · 详见各模型设置",
   "Gemma and Phi ScienceWorld results are measured, team-reported scores. Their per-run episode counts and decoding settings were not supplied in this snapshot.": "Gemma 与 Phi 的 ScienceWorld 数值已更新为团队提供的实测结果。本快照尚未附带这两次评测的实际任务条数与解码设置。",
-  "Acknowledgements: We thank Huawei Ascend for providing computing resources.": "致谢：感谢华为昇腾提供算力支撑"
+  "Acknowledgements: We thank Huawei Ascend for providing computing resources.": "致谢：感谢华为昇腾提供算力支撑",
+  "These development results use different splits and sampling from the headline comparison. Xinghe achieves higher reported development rates than fusion-initialized OPD on both tasks: 73.21% vs 70.06% on SciKnowEval and 77.78% vs 77.51% on ScienceWorld. Final fusion improves both listed rates over the first specialist merge, while ScienceWorld raw mean score decreases from 66.11 to 62.29.": "开发集划分与采样方式不同于上方最终评测。星河在两项开发集指标上均高于融合初始化 OPD：SciKnowEval 为 73.21% 对 70.06%，ScienceWorld 为 77.78% 对 77.51%。最终融合的两项比率均高于第一阶段专家融合，但 ScienceWorld 原始平均分由 66.11 降至 62.29。"
 }

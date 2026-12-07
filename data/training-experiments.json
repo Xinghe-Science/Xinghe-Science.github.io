@@ -190,7 +190,7 @@
         "id": "opd-fusion-step50-dev-20261020",
         "label": "Multi-Teacher OPD (Fusion Init.)",
         "ske_accuracy": 0.7006497524752475,
-        "world_success": 0.7850779510022272,
+        "world_success": 0.7751,
         "world_raw_score": 66.12249443207126,
         "ske_text_tokens_mean": 3158.6409344059407,
         "sources": [
@@ -207,6 +207,12 @@
           "teacher_routing": "Frozen Reasoning and Agentic experts, routed by domain, not logit averaged.",
           "objective": "Sampled reverse-KL k1 policy-gradient; task rewards used for monitoring only.",
           "independent_run": true
+        },
+        "world_success_reported_percent": 77.51,
+        "metric_correction": {
+          "source": "team-provided correction",
+          "metric": "ScienceWorld development success rate",
+          "note": "Success rate updated by the team; other metrics unchanged."
         }
       },
       {

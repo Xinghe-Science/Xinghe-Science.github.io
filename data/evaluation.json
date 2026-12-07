@@ -36,7 +36,7 @@
     "Single-run results. No confidence intervals or statistical significance claims.",
     "The 405-question SciKnowEval L3 holdout is not the entire SciKnowEval benchmark.",
     "DeepSeek is open-source and evaluated via API. Model openness and evaluation access mode are separate attributes.",
-    "Gemma and Phi ScienceWorld full-test values are rough estimates obtained by directly transferring their 100-episode internal-validation success rates (2% and 0%). They are not measured results on the 1,819-episode test set; task composition may differ. SciKnowEval results are reported accuracies on 405 questions."
+    "Gemma and Phi ScienceWorld results were updated to measured team-reported scores (2.53% and 1.74%). Per-run episode counts and decoding metadata were not supplied; no successful-episode counts are inferred."
   ],
   "models": [
     {
@@ -176,16 +176,13 @@
       "display_name": "Gemma-3-4B-it",
       "category": "Open-weight baseline",
       "source": "team_reported",
-      "source_note": "Metrics supplied by the team; detailed decoding and harness settings were not included. ScienceWorld full-test rate is an explicitly requested rough estimate, not an evaluation.",
+      "source_note": "Measured scores supplied by the team; detailed per-run episode counts, decoding and harness settings were not included.",
       "scienceworld": {
         "count": null,
-        "success_rate": null,
-        "status": "estimated",
-        "target_split": "test",
-        "target_count": 1819,
-        "estimated_success_rate": 0.02,
-        "estimation_method": "Direct transfer of internal-validation success rate; no task-mix adjustment.",
-        "basis": {
+        "success_rate": 0.0253,
+        "reported_percent": 2.53,
+        "status": "measured_team_reported",
+        "internal_validation": {
           "split": "internal validation",
           "count": 100,
           "successes": 2,
@@ -208,16 +205,13 @@
       "display_name": "Phi-4-mini-instruct",
       "category": "Open-weight baseline",
       "source": "team_reported",
-      "source_note": "Metrics supplied by the team; detailed decoding and harness settings were not included. ScienceWorld full-test rate is an explicitly requested rough estimate, not an evaluation.",
+      "source_note": "Measured scores supplied by the team; detailed per-run episode counts, decoding and harness settings were not included.",
       "scienceworld": {
         "count": null,
-        "success_rate": null,
-        "status": "estimated",
-        "target_split": "test",
-        "target_count": 1819,
-        "estimated_success_rate": 0.0,
-        "estimation_method": "Direct transfer of internal-validation success rate; no task-mix adjustment.",
-        "basis": {
+        "success_rate": 0.0174,
+        "reported_percent": 1.74,
+        "status": "measured_team_reported",
+        "internal_validation": {
           "split": "internal validation",
           "count": 100,
           "successes": 0,

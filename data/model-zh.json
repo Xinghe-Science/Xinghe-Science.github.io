@@ -244,5 +244,10 @@
   "Additional reported GPQA-Diamond results": "补充 GPQA-Diamond 评测结果",
   "GPQA-Diamond · 198 questions": "GPQA-Diamond · 198 题",
   "Model": "模型",
-  "Accuracy": "准确率"
+  "Accuracy": "准确率",
+  "A nine-model comparison spanning API-evaluated models and locally evaluated open-weight baselines. Results reported by the Xinghe team cover scientific environment interaction and scientific question answering.": "对比九个通过 API 或本地运行评测的模型。结果由星河团队提供，覆盖科学环境交互与科学问答任务。",
+  "Nine-model comparison · highest scores in bold": "九模型对比 · 每列最高分加粗",
+  "Nine models across scientific Reasoning and scientific Agentic tasks.": "九个模型在科学 Reasoning 与科学 Agentic 任务上的对比",
+  "Full test · see source-specific settings": "全量 test · 详见各模型设置",
+  "Gemma and Phi ScienceWorld results are measured, team-reported scores. Their per-run episode counts and decoding settings were not supplied in this snapshot.": "Gemma 与 Phi 的 ScienceWorld 数值已更新为团队提供的实测结果。本快照尚未附带这两次评测的实际任务条数与解码设置。"
 }

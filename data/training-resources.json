@@ -1,0 +1,48 @@
+{
+  "scope": "Xinghe-X1-4B post-training; does not describe pre-training of the Qwen base.",
+  "hardware": {
+    "manufacturer": "Huawei",
+    "driver_reported_accelerator": "Ascend910",
+    "nodes": 1,
+    "accelerator_devices": 8,
+    "physical_boards": 4,
+    "chips_per_board": 2,
+    "hbm_per_device_mib": 65536,
+    "hbm_per_device_gib": 64,
+    "aggregate_hbm_gib": 512,
+    "memory_aggregation_note": "Sum across devices; not a single unified memory pool.",
+    "representative_board_product": "IT22HMDA_4_S",
+    "representative_device_hbm_clock_mhz": 1600
+  },
+  "training_stack": {
+    "orchestration": "veRL",
+    "policy_sharding": "FSDP2",
+    "rollout_engine": "vLLM with Ascend adaptation",
+    "node_count": 1,
+    "visible_device_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "released_checkpoint_dtype": "bfloat16"
+  },
+  "evidence": {
+    "archived_stage_report": "docs/stage_report_2026-09-28.md",
+    "training_launcher": "scripts/run_grpo.sh",
+    "efficiency_launcher": "scripts/run_sciknoweval_grpo_efficiency_ramp_200.sh",
+    "checkpoint": "merged-ties020-mixed509-ties-d020-l100-20261106/merged_hf/config.json",
+    "device_inventory": "npu-smi info",
+    "representative_board_query": "npu-smi info -t board -i 0",
+    "representative_memory_query": "npu-smi info -t memory -i 0 -c 0"
+  },
+  "notes": [
+    "Model/board names are reported by the installed driver. No more specific accelerator SKU or theoretical FLOPS/bandwidth is asserted.",
+    "HBM capacity is driver reported; clock value is from a representative device, not a bandwidth measurement.",
+    "BF16 describes the released checkpoint, not a claim that all training computations and optimizer states use BF16."
+  ]
+}

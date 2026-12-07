@@ -64,3 +64,5 @@ Platform page content is based on the AI4AI project README and workbench, litera
 The gateway and platform homepage embed the supplied `xinghe-pre.mp4` demonstration using native HTML5 video controls. The video is self-hosted in `static/videos/`, uses metadata preloading, supports inline/fullscreen playback, and does not autoplay. Its poster is a frame captured from the supplied video.
 
 The platform narrative is organized around context-driven autonomous learning: task, capability, resource and experience contexts; diagnosis, planning, learning organization and verification. The scientific-reasoning scenario and AI-for-AI/AI-for-Science comparison are research framing, distinguished from currently implemented platform capabilities.
+
+Training-resource specifications are documented on the model homepage and in `data/training-resources.json`: one node, eight Ascend 910 devices on four dual-chip boards, 64 GiB HBM per device (512 GiB aggregate). Capacity and topology are cross-checked against the device inventory and archived training report; no unverified accelerator sub-SKU or theoretical throughput is asserted.

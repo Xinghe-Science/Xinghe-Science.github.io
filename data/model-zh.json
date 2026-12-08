@@ -283,5 +283,17 @@
   "Normalize outcome rewards within each question or task group. For Reasoning, CGE-GRPO then adds a bounded length-efficiency bonus only among correct responses, without renormalizing. Agentic uses the group-relative terminal reward advantage.": "在同一问题或任务的采样组内归一化结果奖励。Reasoning 的 CGE-GRPO 仅为正确回答添加有界长度效率优势，不做二次归一化；Agentic 使用组相对终局奖励优势。",
   "04 / CREDIT ASSIGNMENT": "04 / 信用分配",
   "Trajectory-level signals, generated-token updates": "轨迹级信号与生成 token 更新",
-  "Broadcast each trajectory’s advantage to its model-generated tokens and optimize a clipped policy objective. Observations and Harness-inserted turn boundaries are masked out. This is outcome-level supervision, without separate causal credit for individual actions or reasoning steps.": "将每条轨迹的优势广播到模型生成 token，通过裁剪策略目标更新；环境观察与 Harness 补入的回合边界不参与损失。这属于结果级监督，尚未对单个动作或推理步骤进行独立因果归因。"
+  "Broadcast each trajectory’s advantage to its model-generated tokens and optimize a clipped policy objective. Observations and Harness-inserted turn boundaries are masked out. This is outcome-level supervision, without separate causal credit for individual actions or reasoning steps.": "将每条轨迹的优势广播到模型生成 token，通过裁剪策略目标更新；环境观察与 Harness 补入的回合边界不参与损失。这属于结果级监督，尚未对单个动作或推理步骤进行独立因果归因。",
+  "EXPERIMENT / EXPERT COMPLEMENTARITY": "实验 / 专家互补与融合权衡",
+  "Complementary specialists, a measurable fusion trade-off": "专项能力互补，线性融合仍有权衡",
+  "One experiment connects specialization and fusion: the two experts are the endpoints, with three measured linear blends between them. Both benchmarks use the same development protocol across checkpoints.": "将专项训练与融合比例放在同一实验中：两端是独立训练的专家，中间是三个实测线性融合模型，各检查点采用一致的开发评测协议。",
+  "ScienceWorld · task success": "ScienceWorld · 任务成功率",
+  "SciKnowEval · answer accuracy": "SciKnowEval · 答案准确率",
+  "Measured results at Reasoning weights 0, 25, 50, 75 and 100 percent: reasoning accuracy generally rises while environment task success falls.": "Reasoning 权重为 0%、25%、50%、75%、100% 的实测结果：推理准确率总体上升，环境任务成功率下降。",
+  "Specialization is not a joint improvement": "专项训练并未同时提升两种能力",
+  "The Reasoning expert improves SciKnowEval over the base but loses ScienceWorld performance; the Agentic expert shows the reverse pattern. Their strengths are complementary, rather than interchangeable.": "Reasoning 专家相对基座提升了 SciKnowEval 表现，但 ScienceWorld 表现下降；Agentic 专家呈现相反趋势。两类专项能力具有互补性，不能直接相互替代。",
+  "More Reasoning weight has an Agentic cost": "增加推理专家权重存在交互能力代价",
+  "From 50% to 75% Reasoning weight, SciKnowEval gains 3.20 points while ScienceWorld loses 25.06 points. None of the three tested blends retains both experts’ specialist scores, motivating further integration methods.": "Reasoning 权重从 50% 增至 75% 时，SciKnowEval 提升 3.20 个百分点，ScienceWorld 下降 25.06 个百分点。三个受测中间比例均未同时保留两位专家的专项成绩，因此进一步探索其他能力整合方法。",
+  "Development evaluation: SciKnowEval 404 questions × 16 samples; ScienceWorld 1,796 episodes. Shared-base reference: 55.83% / 23.05% (SciKnowEval / ScienceWorld). Lines connect five measured checkpoints, not training steps or a fitted response curve.": "开发评测：SciKnowEval 404 题 × 每题 16 次采样；ScienceWorld 1,796 个任务。共同基座参考：55.83% / 23.05%（SciKnowEval / ScienceWorld）。折线连接五个实测检查点，不代表训练进程，也不是拟合曲线。",
+  "Experiment data →": "查看实验数据 →"
 }

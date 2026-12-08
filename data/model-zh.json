@@ -323,5 +323,18 @@
   "Origin is defined after the actual magnitude selection. Of the final nonzero update coordinates, 44.03% are selected only from specialist fusion, 25.22% from both inputs, and 30.75% only from mixed-task RL.": "来源按实际幅度筛选后的支持集划分。最终非零更新坐标中，44.03% 仅在专家融合侧保留，25.22% 两侧共同保留，30.75% 仅在混合训练侧保留。",
   "The routes produce nearly orthogonal parameter updates, and the final model retains selected coordinates from both. This supports a non-redundant integration rationale; it does not identify which scientific capabilities individual coordinates encode.": "两条路线的参数更新接近正交，最终模型也实际保留了两侧筛选出的不同坐标，为二次融合的非冗余性提供了依据；这并不等于识别了各坐标对应的科学能力。",
   "The scan matches the archived merge counts exactly. “Unique” means unique after magnitude selection, not absent in the other raw update. Coordinate shares are not performance contributions. A matched ablation removing mixed-route-only selected updates would be needed to test their causal benefit.": "本次全量扫描与归档融合计数完全一致。“独有”指幅度筛选后独有，不代表另一条原始更新在该坐标上为零；坐标占比不是性能贡献比例。若要进一步验证因果收益，需要在匹配条件下消融混合侧独有的保留更新。",
-  "Parameter statistics and audit provenance →": "查看参数统计与审计依据 →"
+  "Parameter statistics and audit provenance →": "查看参数统计与审计依据 →",
+  "EXPERIMENT / THE STUDENT START": "实验 / OPD 的学生初始化",
+  "Merge first, then distill: a stronger start for OPD": "先融合，再蒸馏：强初始化影响 OPD 整合效果",
+  "Hold the teacher bank, training-query order, and 50-update budget fixed, and compare a base-initialized student with a student initialized by equal-weight expert fusion. Also show both starting checkpoints before any OPD updates.": "匹配教师组、训练查询顺序和 50 次更新预算，对比基座初始化与等权专家融合初始化；同时展示两种起点在 OPD 更新前的表现。",
+  "SciKnowEval: base start 55.83%, base plus 50 OPD updates 54.73%, merge start 69.23%, merge plus 50 OPD updates 70.06%.": "SciKnowEval：基座起点 55.83%，基座蒸馏 50 步 54.73%，融合起点 69.23%，融合蒸馏 50 步 70.06%。",
+  "ScienceWorld: base start 23.05%, base plus 50 OPD updates 58.18%, merge start 74.22%, merge plus 50 OPD updates 77.51%.": "ScienceWorld：基座起点 23.05%，基座蒸馏 50 步 58.18%，融合起点 74.22%，融合蒸馏 50 步 77.51%。",
+  "The merge starts above the base student after short OPD": "融合起点已高于基座短程蒸馏后的结果",
+  "Before any OPD updates, the merged student scores 69.23% / 74.22%, above the base-initialized student after 50 updates at 54.73% / 58.18% (SciKnowEval / ScienceWorld).": "无需 OPD 更新的融合起点为 69.23% / 74.22%，已高于基座蒸馏 50 步后的 54.73% / 58.18%（SciKnowEval / ScienceWorld）。",
+  "Short OPD adds to the stronger start": "强起点上，短程 OPD 继续整合能力",
+  "After the same 50 updates, merge initialization reaches 70.06% / 77.51%, higher than base initialization on both metrics and higher than its own starting scores. These runs support considering initialization as part of the integration recipe.": "同为 50 次更新，融合初始化达到 70.06% / 77.51%，两项均高于基座初始化，也高于自身起点。这组对照支持将初始化本身作为能力整合方案的一部分。",
+  "Related observation": "相关研究观察",
+  "Our initialization comparison is directionally consistent with the strong-start observation in": "我们的初始化对照与以下论文的“强起点”观察方向一致：",
+  "(§4.2, Table 1; §4.4). The paper studies five multimodal domains with full-vocabulary reverse KL. Our two text-based science domains use sampled K1 policy gradients; this is a related observation, not a reproduction of Uni-MOPD.": "（§4.2、Table 1；§4.4）。文献研究五域多模态与全词表 reverse KL；我们采用两类文本科学任务与 sampled K1 策略梯度，属于相似观察，并非 Uni-MOPD 的复现。",
+  "Development evaluation: SciKnowEval 404 questions × 16 samples; ScienceWorld easy 1,796 episodes. One run per initialization; equal optimizer updates do not imply equal compute or wall time. The comparison does not isolate whether a stronger policy or proximity to the teachers explains the difference. OPD is an integration baseline, not the training lineage of the final released model.": "开发评测：SciKnowEval 404 题 × 16 次采样；ScienceWorld easy 1,796 个任务。每种初始化均为单次运行；相同更新数不等于相同算力或耗时，尚未隔离能力起点与接近教师等机制。OPD 是能力整合对照，不属于最终发布模型的训练谱系。"
 }

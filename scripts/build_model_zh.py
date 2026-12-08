@@ -7,7 +7,7 @@ source=(ROOT/'model.html').read_text()
 bar='<div class="language-switch" role="group" aria-label="Language / 语言"><a href="model-zh.html" lang="zh-CN" hreflang="zh-CN">中文</a><a href="model.html" lang="en" hreflang="en" aria-current="page">EN</a></div>'
 if 'class="language-switch"' not in source:source=source.replace('<button class="mobile-menu"',bar+'<button class="mobile-menu"',1)
 if 'hreflang="zh-CN" rel="alternate"' not in source:source=source.replace('</head>','<link hreflang="zh-CN" rel="alternate" href="https://xinghe-science.github.io/model-zh.html"><link hreflang="en" rel="alternate" href="https://xinghe-science.github.io/model.html"></head>')
-source=re.sub(r'site\.(css|js)\?v=[^"\s]+',r'site.\1?v=20261208-evidence-review1',source)
+source=re.sub(r'site\.(css|js)\?v=[^"\s]+',r'site.\1?v=20261208-opdinit1',source)
 (ROOT/'model.html').write_text(source)
 # Only translate text nodes outside code, scripts, style and mathematical notation.
 parts=re.split(r'(<[^>]+>)',source);skip=[]
@@ -40,5 +40,7 @@ for metric in ['reasoning','agentic']:
  zh=zh.replace(f'two-route-{metric}-en.svg',f'two-route-{metric}-zh.svg').replace(f'two-route-{metric}-en-mobile.svg',f'two-route-{metric}-zh-mobile.svg')
 for metric in ['directions','support']:
  zh=zh.replace(f'parameter-{metric}-en.svg',f'parameter-{metric}-zh.svg').replace(f'parameter-{metric}-en-mobile.svg',f'parameter-{metric}-zh-mobile.svg')
+for metric in ['reasoning','agentic']:
+ zh=zh.replace(f'opd-init-{metric}-en.svg',f'opd-init-{metric}-zh.svg').replace(f'opd-init-{metric}-en-mobile.svg',f'opd-init-{metric}-zh-mobile.svg')
 (ROOT/'model-zh.html').write_text(zh)
 (ROOT/'static/js/model-zh.js').write_text('"use strict";\nwindow.MODEL_I18N = '+json.dumps(D,ensure_ascii=False)+';\n')

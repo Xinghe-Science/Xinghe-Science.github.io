@@ -13,8 +13,8 @@ plt.rcParams.update({'font.family':'DejaVu Sans','font.size':11,'svg.fonttype':'
 cjk=FontProperties(fname='/System/Library/Fonts/STHeiti Light.ttc',size=11)
 for lang in ['en','zh']:
  for mobile in [False,True]:
-  fig,ax=plt.subplots(figsize=(4.5,3.75) if mobile else (9.4,3.8),dpi=160)
-  fig.patch.set_alpha(0);ax.set_facecolor('none');fig.subplots_adjust(left=.15 if mobile else .075,right=.94,top=.95,bottom=.23)
+  fig,ax=plt.subplots(figsize=(4.5,3.75) if mobile else (5.4,3.8),dpi=160)
+  fig.patch.set_alpha(0);ax.set_facecolor('none');fig.subplots_adjust(left=.15 if mobile else .14,right=.94,top=.95,bottom=.23)
   ax.axvspan(0,4,color=blue,alpha=.035);ax.axvspan(96,100,color=orange,alpha=.045)
   ax.axvline(50,color='#c8d8e6',lw=1,ls=(0,(3,4)),zorder=0)
   for field,color,dy in [('world_success',blue,12),('ske_accuracy',orange,-16)]:
@@ -31,8 +31,8 @@ for lang in ['en','zh']:
   ax.set_ylabel('Rate (%)' if lang=='en' else '评测结果 (%)',color=muted,labelpad=10,**kw)
   fig.savefig(ROOT/f"static/images/expert-tradeoff-{lang}{'-mobile' if mobile else ''}.svg",transparent=True,metadata={'Date':None});plt.close(fig)
   # Specialization changes relative to the common base make the first finding visible.
-  fig,ax=plt.subplots(figsize=(4.5,3.2) if mobile else (9.4,2.65),dpi=160)
-  fig.patch.set_alpha(0);ax.set_facecolor('none');fig.subplots_adjust(left=.17 if mobile else .09,right=.97,top=.94,bottom=.24)
+  fig,ax=plt.subplots(figsize=(4.5,3.2) if mobile else (5.4,3.8),dpi=160)
+  fig.patch.set_alpha(0);ax.set_facecolor('none');fig.subplots_adjust(left=.17 if mobile else .15,right=.97,top=.94,bottom=.24)
   for field,color,shift in [('ske_accuracy',orange,-.16),('world_success',blue,.16)]:
    values=[100*(rows[i][field]-rows['base'][field]) for i in ['ske100','sw425']]
    xp=[v+shift for v in [0,1]]

@@ -295,5 +295,9 @@
   "More Reasoning weight has an Agentic cost": "增加推理专家权重存在交互能力代价",
   "From 50% to 75% Reasoning weight, SciKnowEval gains 3.20 points while ScienceWorld loses 25.06 points. None of the three tested blends retains both experts’ specialist scores, motivating further integration methods.": "Reasoning 权重从 50% 增至 75% 时，SciKnowEval 提升 3.20 个百分点，ScienceWorld 下降 25.06 个百分点。三个受测中间比例均未同时保留两位专家的专项成绩，因此进一步探索其他能力整合方法。",
   "Development evaluation: SciKnowEval 404 questions × 16 samples; ScienceWorld 1,796 episodes. Shared-base reference: 55.83% / 23.05% (SciKnowEval / ScienceWorld). Lines connect five measured checkpoints, not training steps or a fitted response curve.": "开发评测：SciKnowEval 404 题 × 每题 16 次采样；ScienceWorld 1,796 个任务。共同基座参考：55.83% / 23.05%（SciKnowEval / ScienceWorld）。折线连接五个实测检查点，不代表训练进程，也不是拟合曲线。",
-  "Experiment data →": "查看实验数据 →"
+  "Experiment data →": "查看实验数据 →",
+  "A / Specialization relative to the shared base": "A / 专项训练相对共同基座的变化",
+  "B / Trade-offs across linear fusion ratios": "B / 线性融合比例带来的能力权衡",
+  "Changes from the common base: Reasoning expert +16.89 points on SciKnowEval and −5.90 on ScienceWorld; Agentic expert −1.39 and +56.07 points, respectively.": "相对共同基座：Reasoning 专家的 SciKnowEval 提高 16.89 个百分点，ScienceWorld 下降 5.90 个百分点；Agentic 专家分别下降 1.39、提高 56.07 个百分点。",
+  "Zero denotes the shared base. Positive bars indicate gains; negative bars indicate losses.": "零线代表共同基座；向上为提升，向下为下降。"
 }

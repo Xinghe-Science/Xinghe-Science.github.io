@@ -30,3 +30,17 @@ for lang in ['en','zh']:
   ax.set_xlabel('Reasoning expert weight α' if lang=='en' else 'Reasoning 专家融合权重 α',color=muted,labelpad=13,**kw)
   ax.set_ylabel('Rate (%)' if lang=='en' else '评测结果 (%)',color=muted,labelpad=10,**kw)
   fig.savefig(ROOT/f"static/images/expert-tradeoff-{lang}{'-mobile' if mobile else ''}.svg",transparent=True,metadata={'Date':None});plt.close(fig)
+  # Specialization changes relative to the common base make the first finding visible.
+  fig,ax=plt.subplots(figsize=(4.5,3.2) if mobile else (9.4,2.65),dpi=160)
+  fig.patch.set_alpha(0);ax.set_facecolor('none');fig.subplots_adjust(left=.17 if mobile else .09,right=.97,top=.94,bottom=.24)
+  for field,color,shift in [('ske_accuracy',orange,-.16),('world_success',blue,.16)]:
+   values=[100*(rows[i][field]-rows['base'][field]) for i in ['ske100','sw425']]
+   xp=[v+shift for v in [0,1]]
+   ax.bar(xp,values,width=.24,color=color,alpha=.9,zorder=3)
+   for pos,value in zip(xp,values):
+    ax.annotate(f'{value:+.2f}',(pos,value),xytext=(0,7 if value>=0 else -7),textcoords='offset points',ha='center',va='bottom' if value>=0 else 'top',fontsize=10,color=color)
+  ax.axhline(0,color='#91a7bb',lw=1.1)
+  ax.set(xlim=(-.5,1.5),ylim=(-20,72),xticks=[0,1],yticks=[0,20,40,60]);ax.set_xticklabels(['Reasoning Expert','Agentic Expert'] if lang=='en' else ['Reasoning 专家','Agentic 专家'],**kw)
+  ax.tick_params(length=0,pad=10,labelcolor=muted,labelsize=10);ax.grid(axis='y',color='#e1eaf3',lw=.8);ax.set_axisbelow(True)
+  ax.set_ylabel('Change vs base (pp)' if lang=='en' else '相对基座变化（百分点）',color=muted,labelpad=10,**kw)
+  fig.savefig(ROOT/f"static/images/expert-specialization-{lang}{'-mobile' if mobile else ''}.svg",transparent=True,metadata={'Date':None});plt.close(fig)

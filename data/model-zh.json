@@ -299,5 +299,17 @@
   "A / Specialization relative to the shared base": "A / 专项训练相对共同基座的变化",
   "B / Trade-offs across linear fusion ratios": "B / 线性融合比例带来的能力权衡",
   "Changes from the common base: Reasoning expert +16.89 points on SciKnowEval and −5.90 on ScienceWorld; Agentic expert −1.39 and +56.07 points, respectively.": "相对共同基座：Reasoning 专家的 SciKnowEval 提高 16.89 个百分点，ScienceWorld 下降 5.90 个百分点；Agentic 专家分别下降 1.39、提高 56.07 个百分点。",
-  "Zero denotes the shared base. Positive bars indicate gains; negative bars indicate losses.": "零线代表共同基座；向上为提升，向下为下降。"
+  "Zero denotes the shared base. Positive bars indicate gains; negative bars indicate losses.": "零线代表共同基座；向上为提升，向下为下降。",
+  "EXPERIMENT / TWO-ROUTE INTEGRATION": "实验 / 两条训练路线与二次融合",
+  "Two effective routes, a stronger combined checkpoint": "两条训练路线均有效，二次融合进一步整合能力",
+  "Compare the common base with mixed-task post-training, separately trained specialists followed by fusion, and their final second-stage fusion. All four checkpoints use the same development evaluation protocol.": "对照共同基座、混合任务后训练、专家分别训练后融合，以及两者的最终二次融合。四个检查点采用一致的开发评测协议。",
+  "SciKnowEval · scientific reasoning": "SciKnowEval · 科学 Reasoning",
+  "ScienceWorld · scientific interaction": "ScienceWorld · 科学 Agentic",
+  "SciKnowEval development accuracy: shared base 55.83%, mixed-task RL 69.07%, specialist fusion 72.40%, final second-stage fusion 73.21%.": "SciKnowEval 开发准确率：共同基座 55.83%，混合后训练 69.07%，专家融合 72.40%，最终二次融合 73.21%。",
+  "ScienceWorld development success: shared base 23.05%, mixed-task RL 75.72%, specialist fusion 77.56%, final second-stage fusion 77.78%.": "ScienceWorld 开发成功率：共同基座 23.05%，混合后训练 75.72%，专家融合 77.56%，最终二次融合 77.78%。",
+  "Both routes improve on the shared base": "两条路线均带来双领域收益",
+  "Mixed-task RL reaches 69.07% / 75.72%, and specialist fusion reaches 72.40% / 77.56%, versus the base’s 55.83% / 23.05% (SciKnowEval / ScienceWorld). Both routes improve both reported task metrics.": "相对基座的 55.83% / 23.05%，混合后训练达到 69.07% / 75.72%，专家单训后融合达到 72.40% / 77.56%（SciKnowEval / ScienceWorld）。两条路线均提升了两项任务指标。",
+  "Second-stage fusion improves reasoning while retaining interaction": "二次融合进一步提升推理，并保持交互能力",
+  "The final checkpoint reaches 73.21% / 77.78%, above both inputs on the two task metrics. Compared with specialist fusion, reasoning improves from 72.40% to 73.21%, while task success stays close at 77.56% to 77.78%. This supports the selected integration recipe in these development experiments.": "最终模型达到 73.21% / 77.78%，两项任务指标的点估计均高于两条输入路线。相对专家融合，推理准确率从 72.40% 提升至 73.21%，交互成功率保持在相近水平（77.56% → 77.78%），为采用这套二次融合方案提供了开发实验依据。",
+  "Development sets: SciKnowEval 404 questions × 16 samples; ScienceWorld 1,796 episodes. These are checkpoint comparisons, not matched-budget or multi-seed ablations. ScienceWorld mean environment score falls from 66.11 for specialist fusion to 62.29 after second-stage fusion, so the final model does not improve every metric.": "开发集：SciKnowEval 404 题 × 每题 16 次采样；ScienceWorld 1,796 个任务。这里是检查点对照，未进行训练预算匹配或多随机种子消融。ScienceWorld 平均环境分数从专家融合的 66.11 降至二次融合的 62.29，因此最终模型并非在所有指标上均有提升。"
 }

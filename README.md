@@ -14,10 +14,11 @@ Open [the local preview](http://127.0.0.1:4173/).
 
 ## Contents
 
-- `index.html`: 科言星河总入口，分别进入模型与平台主页。
-- `model.html`: existing model introduction, method, results, recorded example, and setup instructions.
+- `index.html`: Chinese Xinghe-X1-4B model homepage, with a link to the platform.
+- `model.html`: English model page and source for the Chinese homepage.
+- `model-zh.html`: compatibility redirect to the homepage.
 - `platform.html`: platform introduction, documented capabilities, and interactive workflow overview.
-- `static/css/portal.css` and `static/js/portal.js`: gateway/platform layout, navigation, and workflow tabs.
+- `static/css/portal.css` and `static/js/portal.js`: platform layout, navigation, and workflow tabs.
 - `static/css/site.css`: responsive Xinghe styling.
 - `static/css/vendor/bulma.min.css`: locally hosted template framework.
 - `static/js/site.js`: benchmark selection, trajectory replay, command tabs, copy buttons, and mobile navigation.
@@ -33,7 +34,7 @@ The ScienceWorld action loop and termination logic are shared; Xinghe uses its a
 
 The published Xinghe checkpoint's five safetensor shard SHA256 hashes were verified against the archived, evaluated checkpoint. The site does not claim a general leaderboard ranking or statistical significance from these single-run results.
 
-To update results, edit both `data/evaluation.json` and the matching table / default chart in `index.html`. The interactive chart reads its values from that accessible HTML table. The real trajectory JSON and its replay in `static/js/site.js` should also stay in sync.
+To update results, edit both `data/evaluation.json` and the matching table / default chart in `model.html`, then regenerate `index.html`. The interactive chart reads its values from that accessible HTML table. The real trajectory JSON and its replay in `static/js/site.js` should also stay in sync.
 
 ## GitHub Pages
 
@@ -59,9 +60,9 @@ The fusion study includes archived multi-teacher OPD controls: base initializati
 
 The Agent Harness section describes parameterized ScienceWorld action templates with separately presented visible objects, Harness-level output validation followed by simulator parsing and executability checks, and active observation with context-bounded action–feedback history. The wiring example is illustrative rather than a recorded successful action.
 
-Platform page content is based on the AI4AI project README and workbench, literature, and improvement documentation. No private server address or application credentials are published. The gateway preserves existing model section links by redirecting recognized legacy hashes to `model.html`.
+Platform page content is based on the AI4AI project README and workbench, literature, and improvement documentation. No private server address or application credentials are published.
 
-The gateway and platform homepage embed the supplied `xinghe-pre.mp4` demonstration using native HTML5 video controls. The video is self-hosted in `static/videos/`, uses metadata preloading, supports inline/fullscreen playback, and does not autoplay. Its poster is a frame captured from the supplied video.
+The platform page embeds the supplied `xinghe-pre.mp4` demonstration using native HTML5 video controls. The video is self-hosted in `static/videos/`, uses metadata preloading, supports inline/fullscreen playback, and does not autoplay. Its poster is a frame captured from the supplied video.
 
 The platform narrative is organized around context-driven autonomous learning: task, capability, resource and experience contexts; diagnosis, planning, learning organization and verification. The scientific-reasoning scenario and AI-for-AI/AI-for-Science comparison are research framing, distinguished from currently implemented platform capabilities.
 
@@ -69,7 +70,7 @@ Training-resource specifications are documented on the model homepage and in `da
 
 ## Model-page languages
 
-`model.html` is the English source page; `model-zh.html` is its static Chinese counterpart. Both expose a persistent language switch that preserves the current section. Chinese gateway/platform links default to the Chinese model page.
+`model.html` is the English source page and `index.html` is the generated Chinese homepage. The language switch and the redirect from `model-zh.html` preserve section links.
 
 Update `data/model-zh.json` and run `python scripts/build_model_zh.py` after editing the English page. The generator retains shared model metrics, mathematical notation and commands, produces localized plot assets, and builds the Chinese interaction dictionary. Archived simulator observations stay in their original English; detailed technical notes are linked as English documentation.
 

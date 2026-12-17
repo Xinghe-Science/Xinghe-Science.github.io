@@ -1,9 +1,4 @@
 "use strict";
-// Preserve existing model deep links when the root becomes the project gateway.
-const legacyHashes = new Set(["#overview", "#method", "#evaluation", "#protocol", "#in-action", "#get-started", "#agent-harness", "#main-content-model"]);
-if (location.pathname.endsWith("/") || location.pathname.endsWith("/index.html")) {
-  if (legacyHashes.has(location.hash)) location.replace(`model.html${location.hash}`);
-}
 const menu = document.querySelector(".mobile-menu");
 const links = document.querySelector("#nav-links");
 function closeMenu() { links.classList.remove("is-open"); menu.setAttribute("aria-expanded", "false"); menu.setAttribute("aria-label", "打开导航"); }
